@@ -1,19 +1,19 @@
-BETTING ODDS REPORT | 2026-12-05
+BETTING ODDS REPORT | 2026-12-06
 
 HEADLINE
-NFL: Cincinnati Bengals priced as heavy favorite vs Cleveland Browns (-324)
+NFL: Cleveland Browns priced as heavy favorite vs Cincinnati Bengals (-850)
 
 SNAPSHOT
 A full multi-league betting board is live, giving the desk enough volume to compare favorites, totals and matchup pricing.
 
 KEY DATA
-- Total games checked: 61
+- Total games checked: 57
 - Market cards generated: 21
 - Odds API key found: True
 
 EDITORIAL SIGNALS
-- Lead market: NFL: Cincinnati Bengals priced as heavy favorite vs Cleveland Browns (-324)
-- Total games checked: 61.
+- Lead market: NFL: Cleveland Browns priced as heavy favorite vs Cincinnati Bengals (-850)
+- Total games checked: 57.
 - Cards prioritize implied probability, expected margin and scoring environment instead of raw odds alone.
 - Betting context should remain descriptive and journalist-facing, not prescriptive wagering advice.
 - Active sports on board: College Football, MLB, NBA, NFL, NHL.
@@ -26,143 +26,156 @@ A full multi-league betting board is live, giving the desk enough volume to comp
 NFL
 TOP BOARD
 
-Detroit Lions at Atlanta Falcons — 1:00 PM ET
+Detroit Lions at Atlanta Falcons — 1:02 PM ET
 Bookmaker: DraftKings
-Moneyline: Detroit Lions -319 / Atlanta Falcons +255
-Spread: Detroit Lions -6.5 (-112) / Atlanta Falcons +6.5 (-107)
-Total: +53.5 (Over -114 / Under -106)
+Spread: Detroit Lions -17.5 (-113) / Atlanta Falcons +17.5 (-117)
+Total: +30.5 (Over -112 / Under -117)
 Market read:
-- Detroit Lions carries an implied win probability of approximately 76.1% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Detroit Lions before lineup, injury and late-news adjustments.
+- The market card is active, but sportsbook pricing was incomplete when the report generated.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+- The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage.
+
+Washington Commanders at Tennessee Titans — 1:02 PM ET
+Bookmaker: DraftKings
+Moneyline: Washington Commanders +150 / Tennessee Titans -201
+Spread: Washington Commanders +2.5 (+129) / Tennessee Titans -2.5 (-172)
+Total: +43.5 (Over -153 / Under +116)
+Market read:
+- Tennessee Titans carries an implied win probability of approximately 66.8% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Tennessee Titans before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-Jacksonville Jaguars at Chicago Bears — 1:00 PM ET
+Cincinnati Bengals at Cleveland Browns — 1:02 PM ET
 Bookmaker: DraftKings
-Moneyline: Jacksonville Jaguars +139 / Chicago Bears -165
-Spread: Jacksonville Jaguars +3 (-107) / Chicago Bears -3 (-113)
-Total: +43.5 (Over -105 / Under -114)
+Moneyline: Cincinnati Bengals +504 / Cleveland Browns -850
+Spread: Cincinnati Bengals +7.5 (-107) / Cleveland Browns -7.5 (-123)
+Total: +46.5 (Over -121 / Under -109)
 Market read:
-- Chicago Bears carries an implied win probability of approximately 62.3% based on the listed moneyline.
+- Cleveland Browns carries an implied win probability of approximately 89.5% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Cleveland Browns before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Jacksonville Jaguars at Chicago Bears — 1:02 PM ET
+Bookmaker: DraftKings
+Moneyline: Jacksonville Jaguars +860 / Chicago Bears -1940
+Spread: Jacksonville Jaguars +9.5 (-113) / Chicago Bears -9.5 (-116)
+Total: +39.5 (Over -114 / Under -116)
+Market read:
+- Chicago Bears carries an implied win probability of approximately 95.1% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Chicago Bears before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-Cincinnati Bengals at Cleveland Browns — 1:00 PM ET
+San Francisco 49ers at New York Giants — 1:02 PM ET
 Bookmaker: DraftKings
-Moneyline: Cincinnati Bengals -324 / Cleveland Browns +262
-Spread: Cincinnati Bengals -7 (-110) / Cleveland Browns +7 (-109)
-Total: +40.5 (Over -106 / Under -114)
+Moneyline: San Francisco 49ers -1160 / New York Giants +640
+Spread: San Francisco 49ers -8.5 (-112) / New York Giants +8.5 (-118)
+Total: +52.5 (Over -128 / Under -103)
 Market read:
-- Cincinnati Bengals carries an implied win probability of approximately 76.4% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Cincinnati Bengals before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-Green Bay Packers at New Orleans Saints — 1:00 PM ET
-Bookmaker: DraftKings
-Moneyline: Green Bay Packers -272 / New Orleans Saints +223
-Spread: Green Bay Packers -5.5 (-122) / New Orleans Saints +5.5 (+102)
-Total: +43.5 (Over -109 / Under -110)
-Market read:
-- Green Bay Packers carries an implied win probability of approximately 73.1% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Green Bay Packers before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-Los Angeles Chargers at Tampa Bay Buccaneers — 1:00 PM ET
-Bookmaker: DraftKings
-Moneyline: Los Angeles Chargers +240 / Tampa Bay Buccaneers -294
-Spread: Los Angeles Chargers +6 (-112) / Tampa Bay Buccaneers -6 (-107)
-Total: +41.5 (Over -110 / Under -109)
-Market read:
-- Tampa Bay Buccaneers carries an implied win probability of approximately 74.6% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Tampa Bay Buccaneers before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-San Francisco 49ers at New York Giants — 1:00 PM ET
-Bookmaker: DraftKings
-Moneyline: San Francisco 49ers -343 / New York Giants +276
-Spread: San Francisco 49ers -7 (-110) / New York Giants +7 (-109)
-Total: +46.5 (Over -112 / Under -107)
-Market read:
-- San Francisco 49ers carries an implied win probability of approximately 77.4% based on the listed moneyline.
+- San Francisco 49ers carries an implied win probability of approximately 92.1% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward San Francisco 49ers before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-Washington Commanders at Tennessee Titans — 1:00 PM ET
+Los Angeles Chargers at Tampa Bay Buccaneers — 1:02 PM ET
 Bookmaker: DraftKings
-Moneyline: Washington Commanders -201 / Tennessee Titans +168
-Spread: Washington Commanders -3.5 (-112) / Tennessee Titans +3.5 (-107)
-Total: +42.5 (Over -110 / Under -109)
+Moneyline: Los Angeles Chargers +1900 / Tampa Bay Buccaneers -10000
+Spread: Los Angeles Chargers +10.5 (-103) / Tampa Bay Buccaneers -10.5 (-128)
+Total: +34.5 (Over -134 / Under +101)
 Market read:
-- Washington Commanders carries an implied win probability of approximately 66.8% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Washington Commanders before lineup, injury and late-news adjustments.
+- Tampa Bay Buccaneers carries an implied win probability of approximately 99.0% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Tampa Bay Buccaneers before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Green Bay Packers at New Orleans Saints — 1:02 PM ET
+Bookmaker: DraftKings
+Moneyline: Green Bay Packers -1740 / New Orleans Saints +810
+Spread: Green Bay Packers -7.5 (-116) / New Orleans Saints +7.5 (-114)
+Total: +56.5 (Over -157 / Under +119)
+Market read:
+- Green Bay Packers carries an implied win probability of approximately 94.6% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Green Bay Packers before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 Philadelphia Eagles at Arizona Cardinals — 4:05 PM ET
 Bookmaker: DraftKings
-Moneyline: Philadelphia Eagles -197 / Arizona Cardinals +165
-Spread: Philadelphia Eagles -3.5 (-117) / Arizona Cardinals +3.5 (-103)
-Total: +37.5 (Over -116 / Under -103)
+Moneyline: Philadelphia Eagles -209 / Arizona Cardinals +174
+Spread: Philadelphia Eagles -3.5 (-118) / Arizona Cardinals +3.5 (-101)
+Total: +38.5 (Over -112 / Under -107)
 Market read:
-- Philadelphia Eagles carries an implied win probability of approximately 66.3% based on the listed moneyline.
+- Philadelphia Eagles carries an implied win probability of approximately 67.6% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Philadelphia Eagles before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 College Football
 TOP BOARD
 
-Wake Forest Demon Deacons at Miami Hurricanes — 12:08 PM ET
-Bookmaker: FanDuel
-Moneyline: Wake Forest Demon Deacons -265 / Miami Hurricanes +210
+Navy Midshipmen at Army Black Knights — 3:00 PM ET
+Bookmaker: DraftKings
+Moneyline: Navy Midshipmen -108 / Army Black Knights -112
+Spread: Navy Midshipmen +1.5 (-118) / Army Black Knights -1.5 (-102)
+Total: +38.5 (Over +100 / Under -120)
 Market read:
-- Wake Forest Demon Deacons carries an implied win probability of approximately 72.6% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Wake Forest Demon Deacons before lineup, injury and late-news adjustments.
-
-Toledo Rockets at Buffalo Bulls — 12:12 PM ET
-Bookmaker: FanDuel
-Moneyline: Toledo Rockets -225 / Buffalo Bulls +176
-Spread: Toledo Rockets -1.5 (+550) / Buffalo Bulls +1.5 (-1100)
-Market read:
-- Toledo Rockets carries an implied win probability of approximately 69.2% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Toledo Rockets before lineup, injury and late-news adjustments.
+- Army Black Knights carries an implied win probability of approximately 52.8% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Army Black Knights before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-Texas Longhorns at Georgia Bulldogs — 4:00 PM ET
-Bookmaker: DraftKings
-Moneyline: Texas Longhorns +260 / Georgia Bulldogs -325
-Spread: Texas Longhorns +7.5 (-105) / Georgia Bulldogs -7.5 (-115)
-Total: +44.5 (Over -105 / Under -115)
+Cincinnati Bearcats at Alabama Crimson Tide — 2:30 PM ET
+Bookmaker: FanDuel
+Moneyline: Cincinnati Bearcats +500 / Alabama Crimson Tide -690
+Spread: Cincinnati Bearcats +16.5 (-110) / Alabama Crimson Tide -16.5 (-110)
+Total: +55.5 (Over -105 / Under -115)
 Market read:
-- Georgia Bulldogs carries an implied win probability of approximately 76.5% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Georgia Bulldogs before lineup, injury and late-news adjustments.
+- Alabama Crimson Tide carries an implied win probability of approximately 87.3% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Alabama Crimson Tide before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-UCLA Bruins at Indiana Hoosiers — 8:00 PM ET
-Bookmaker: DraftKings
-Moneyline: UCLA Bruins +470 / Indiana Hoosiers -650
-Spread: UCLA Bruins +14 (-110) / Indiana Hoosiers -14 (-110)
-Total: +39.5 (Over -118 / Under -102)
+Indiana Hoosiers at BYU Cougars — 8:00 PM ET
+Bookmaker: FanDuel
+Moneyline: Indiana Hoosiers -125 / BYU Cougars +104
+Spread: Indiana Hoosiers -1.5 (-115) / BYU Cougars +1.5 (-105)
+Total: +42.5 (Over -104 / Under -116)
 Market read:
-- Indiana Hoosiers carries an implied win probability of approximately 86.7% based on the listed moneyline.
+- Indiana Hoosiers carries an implied win probability of approximately 55.6% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Indiana Hoosiers before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-North Texas Mean Green at UTSA Roadrunners — 8:00 PM ET
+Iowa Hawkeyes at Tennessee Volunteers — 12:00 PM ET
 Bookmaker: FanDuel
-Moneyline: North Texas Mean Green +164 / UTSA Roadrunners -200
-Spread: North Texas Mean Green +4.5 (-110) / UTSA Roadrunners -4.5 (-110)
-Total: +57.5 (Over -110 / Under -110)
+Moneyline: Iowa Hawkeyes +195 / Tennessee Volunteers -240
+Spread: Iowa Hawkeyes +5.5 (-104) / Tennessee Volunteers -5.5 (-116)
+Total: +37.5 (Over -106 / Under -114)
 Market read:
-- UTSA Roadrunners carries an implied win probability of approximately 66.7% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward UTSA Roadrunners before lineup, injury and late-news adjustments.
+- Tennessee Volunteers carries an implied win probability of approximately 70.6% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Tennessee Volunteers before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-Navy Midshipmen at Army Black Knights — 3:00 PM ET
-Bookmaker: DraftKings
-Moneyline: Navy Midshipmen -105 / Army Black Knights -115
-Spread: Navy Midshipmen +1.5 (-115) / Army Black Knights -1.5 (-105)
-Total: +38.5 (Over -110 / Under -110)
+Boise State Broncos at Texas Longhorns — 3:30 PM ET
+Bookmaker: FanDuel
+Moneyline: Boise State Broncos +1060 / Texas Longhorns -2000
+Spread: Boise State Broncos +20.5 (+102) / Texas Longhorns -20.5 (-122)
+Total: +51.5 (Over -110 / Under -110)
 Market read:
-- Army Black Knights carries an implied win probability of approximately 53.5% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Army Black Knights before lineup, injury and late-news adjustments.
+- Texas Longhorns carries an implied win probability of approximately 95.2% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Texas Longhorns before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Texas Tech Red Raiders at Miami Hurricanes — 7:30 PM ET
+Bookmaker: DraftKings
+Moneyline: Texas Tech Red Raiders +200 / Miami Hurricanes -245
+Spread: Texas Tech Red Raiders +6.5 (-105) / Miami Hurricanes -6.5 (-115)
+Total: +64.5 (Over -110 / Under -110)
+Market read:
+- Miami Hurricanes carries an implied win probability of approximately 71.0% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Miami Hurricanes before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Western Michigan Broncos at Texas State Bobcats — 2:30 PM ET
+Bookmaker: FanDuel
+Moneyline: Western Michigan Broncos +202 / Texas State Bobcats -245
+Spread: Western Michigan Broncos +6.5 (+104) / Texas State Bobcats -6.5 (-128)
+Total: +54.5 (Over -110 / Under -110)
+Market read:
+- Texas State Bobcats carries an implied win probability of approximately 71.0% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Texas State Bobcats before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 Delaware Blue Hens at Miami (OH) RedHawks — 1:30 PM ET
@@ -181,171 +194,171 @@ No MLB betting board is currently available. Monitor probable pitchers, lineup c
 NBA
 TOP BOARD
 
-Boston Celtics at Detroit Pistons — 7:40 PM ET
-Bookmaker: DraftKings
-Moneyline: Boston Celtics -218 / Detroit Pistons +181
-Spread: Boston Celtics -5.5 (-111) / Detroit Pistons +5.5 (-109)
-Total: +206.5 (Over -108 / Under -112)
-Market read:
-- Boston Celtics carries an implied win probability of approximately 68.6% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Boston Celtics before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-Memphis Grizzlies at Portland Trail Blazers — 10:10 PM ET
-Bookmaker: DraftKings
-Moneyline: Memphis Grizzlies +160 / Portland Trail Blazers -192
-Spread: Memphis Grizzlies +4.5 (-108) / Portland Trail Blazers -4.5 (-112)
-Total: +223.5 (Over -115 / Under -105)
-Market read:
-- Portland Trail Blazers carries an implied win probability of approximately 65.8% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Portland Trail Blazers before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
 Phoenix Suns at Houston Rockets — 3:40 PM ET
 Bookmaker: FanDuel
-Moneyline: Phoenix Suns +310 / Houston Rockets -390
+Moneyline: Phoenix Suns +330 / Houston Rockets -420
 Spread: Phoenix Suns +9.5 (-106) / Houston Rockets -9.5 (-114)
-Total: +220.5 (Over -110 / Under -110)
+Total: +219.5 (Over -108 / Under -112)
 Market read:
-- Houston Rockets carries an implied win probability of approximately 79.6% based on the listed moneyline.
+- Houston Rockets carries an implied win probability of approximately 80.8% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Houston Rockets before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 Milwaukee Bucks at Utah Jazz — 5:10 PM ET
 Bookmaker: FanDuel
-Moneyline: Milwaukee Bucks +130 / Utah Jazz -154
-Spread: Milwaukee Bucks +3.5 (-105) / Utah Jazz -3.5 (-115)
-Total: +231.5 (Over -106 / Under -114)
+Moneyline: Milwaukee Bucks +126 / Utah Jazz -148
+Spread: Milwaukee Bucks +3.5 (-118) / Utah Jazz -3.5 (-104)
+Total: +230.5 (Over -110 / Under -110)
 Market read:
-- Utah Jazz carries an implied win probability of approximately 60.6% based on the listed moneyline.
+- Utah Jazz carries an implied win probability of approximately 59.7% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Utah Jazz before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 Orlando Magic at Cleveland Cavaliers — 6:10 PM ET
 Bookmaker: FanDuel
-Moneyline: Orlando Magic +110 / Cleveland Cavaliers -130
-Spread: Orlando Magic +2.5 (-112) / Cleveland Cavaliers -2.5 (-108)
+Moneyline: Orlando Magic -108 / Cleveland Cavaliers -108
+Spread: Orlando Magic +1.5 (-120) / Cleveland Cavaliers -1.5 (-102)
 Total: +221.5 (Over -110 / Under -110)
 Market read:
-- Cleveland Cavaliers carries an implied win probability of approximately 56.5% based on the listed moneyline.
+- Cleveland Cavaliers carries an implied win probability of approximately 51.9% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Cleveland Cavaliers before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 Washington Wizards at New York Knicks — 6:10 PM ET
 Bookmaker: FanDuel
-Moneyline: Washington Wizards +430 / New York Knicks -590
-Spread: Washington Wizards +11.5 (-106) / New York Knicks -11.5 (-114)
-Total: +215.5 (Over -110 / Under -110)
+Moneyline: Washington Wizards +340 / New York Knicks -430
+Spread: Washington Wizards +10.5 (-114) / New York Knicks -10.5 (-106)
+Total: +216.5 (Over -115 / Under -105)
 Market read:
-- New York Knicks carries an implied win probability of approximately 85.5% based on the listed moneyline.
+- New York Knicks carries an implied win probability of approximately 81.1% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward New York Knicks before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 Los Angeles Clippers at Minnesota Timberwolves — 7:10 PM ET
 Bookmaker: FanDuel
-Moneyline: Los Angeles Clippers +235 / Minnesota Timberwolves -290
-Spread: Los Angeles Clippers +7.5 (-110) / Minnesota Timberwolves -7.5 (-110)
-Total: +221.5 (Over -110 / Under -110)
+Moneyline: Los Angeles Clippers +265 / Minnesota Timberwolves -330
+Spread: Los Angeles Clippers +7.5 (-105) / Minnesota Timberwolves -7.5 (-115)
+Total: +217.5 (Over -106 / Under -114)
 Market read:
-- Minnesota Timberwolves carries an implied win probability of approximately 74.4% based on the listed moneyline.
+- Minnesota Timberwolves carries an implied win probability of approximately 76.7% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Minnesota Timberwolves before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 Los Angeles Lakers at Oklahoma City Thunder — 7:10 PM ET
 Bookmaker: FanDuel
-Moneyline: Los Angeles Lakers -138 / Oklahoma City Thunder +118
-Spread: Los Angeles Lakers -2.5 (-105) / Oklahoma City Thunder +2.5 (-115)
-Total: +223.5 (Over -114 / Under -106)
+Moneyline: Los Angeles Lakers -102 / Oklahoma City Thunder -116
+Spread: Los Angeles Lakers +1.5 (-115) / Oklahoma City Thunder -1.5 (-105)
+Total: +222.5 (Over -114 / Under -106)
 Market read:
-- Los Angeles Lakers carries an implied win probability of approximately 58.0% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Los Angeles Lakers before lineup, injury and late-news adjustments.
+- Oklahoma City Thunder carries an implied win probability of approximately 53.7% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Oklahoma City Thunder before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Sacramento Kings at Denver Nuggets — 9:10 PM ET
+Bookmaker: FanDuel
+Moneyline: Sacramento Kings +610 / Denver Nuggets -900
+Spread: Sacramento Kings +13.5 (-104) / Denver Nuggets -13.5 (-118)
+Total: +229.5 (Over -115 / Under -105)
+Market read:
+- Denver Nuggets carries an implied win probability of approximately 90.0% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Denver Nuggets before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Boston Celtics at Atlanta Hawks — 7:10 PM ET
+Bookmaker: DraftKings
+Moneyline: Boston Celtics -147 / Atlanta Hawks +124
+Spread: Boston Celtics -3.5 (-105) / Atlanta Hawks +3.5 (-115)
+Total: +214.5 (Over -105 / Under -115)
+Market read:
+- Boston Celtics carries an implied win probability of approximately 59.5% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Boston Celtics before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 NHL
 TOP BOARD
 
-Florida Panthers at Montréal Canadiens — 1:08 PM ET
+San Jose Sharks at Pittsburgh Penguins — 3:08 PM ET
 Bookmaker: DraftKings
-Moneyline: Florida Panthers +450 / Montréal Canadiens -720
-Spread: Florida Panthers +1.5 (-140) / Montréal Canadiens -1.5 (+110)
-Total: +6.5 (Over -105 / Under -125)
+Moneyline: San Jose Sharks +190 / Pittsburgh Penguins -250
+Spread: San Jose Sharks +1.5 (-115) / Pittsburgh Penguins -1.5 (-115)
+Total: +6.5 (Over -130 / Under +100)
 Market read:
-- Montréal Canadiens carries an implied win probability of approximately 87.8% based on the listed moneyline.
+- Pittsburgh Penguins carries an implied win probability of approximately 71.4% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Pittsburgh Penguins before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Nashville Predators at St Louis Blues — 5:10 PM ET
+Bookmaker: DraftKings
+Moneyline: Nashville Predators +136 / St Louis Blues -162
+Spread: Nashville Predators +1.5 (-192) / St Louis Blues -1.5 (+160)
+Total: +6.5 (Over +114 / Under -135)
+Market read:
+- St Louis Blues carries an implied win probability of approximately 61.8% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward St Louis Blues before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Edmonton Oilers at Chicago Blackhawks — 7:10 PM ET
+Bookmaker: DraftKings
+Moneyline: Edmonton Oilers -218 / Chicago Blackhawks +180
+Spread: Edmonton Oilers -1.5 (+120) / Chicago Blackhawks +1.5 (-142)
+Total: +5.5 (Over -135 / Under +114)
+Market read:
+- Edmonton Oilers carries an implied win probability of approximately 68.6% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Edmonton Oilers before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Ottawa Senators at Montréal Canadiens — 7:10 PM ET
+Bookmaker: DraftKings
+Moneyline: Ottawa Senators -102 / Montréal Canadiens -118
+Spread: Ottawa Senators +1.5 (-250) / Montréal Canadiens -1.5 (+205)
+Total: +5.5 (Over -135 / Under +114)
+Market read:
+- Montréal Canadiens carries an implied win probability of approximately 54.1% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Montréal Canadiens before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-Detroit Red Wings at Boston Bruins — 1:08 PM ET
+Winnipeg Jets at Anaheim Ducks — 8:10 PM ET
 Bookmaker: DraftKings
-Moneyline: Detroit Red Wings +1800 / Boston Bruins -6500
-Spread: Detroit Red Wings +2.5 (+114) / Boston Bruins -2.5 (-145)
-Total: +9.5 (Over +140 / Under -180)
+Moneyline: Winnipeg Jets +124 / Anaheim Ducks -148
+Spread: Winnipeg Jets +1.5 (-198) / Anaheim Ducks -1.5 (+164)
+Total: +6.5 (Over -135 / Under +114)
 Market read:
-- Boston Bruins carries an implied win probability of approximately 98.5% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Boston Bruins before lineup, injury and late-news adjustments.
+- Anaheim Ducks carries an implied win probability of approximately 59.7% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Anaheim Ducks before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-Columbus Blue Jackets at Nashville Predators — 2:09 PM ET
+Buffalo Sabres at Seattle Kraken — 8:10 PM ET
 Bookmaker: DraftKings
-Moneyline: Columbus Blue Jackets -120 / Nashville Predators -110
-Spread: Columbus Blue Jackets -1.5 (+280) / Nashville Predators +1.5 (-395)
-Total: +4.5 (Over -215 / Under +165)
+Moneyline: Buffalo Sabres -166 / Seattle Kraken +140
+Spread: Buffalo Sabres -1.5 (+145) / Seattle Kraken +1.5 (-175)
+Total: +6.5 (Over -118 / Under -102)
 Market read:
-- Columbus Blue Jackets carries an implied win probability of approximately 54.5% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Columbus Blue Jackets before lineup, injury and late-news adjustments.
+- Buffalo Sabres carries an implied win probability of approximately 62.4% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Buffalo Sabres before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
-New Jersey Devils at Pittsburgh Penguins — 3:08 PM ET
+Colorado Avalanche at New York Islanders — 1:10 PM ET
 Bookmaker: DraftKings
-Moneyline: New Jersey Devils -230 / Pittsburgh Penguins +175
-Spread: New Jersey Devils -1.5 (+100) / Pittsburgh Penguins +1.5 (-130)
-Total: +6.5 (Over -140 / Under +110)
-Market read:
-- New Jersey Devils carries an implied win probability of approximately 69.7% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward New Jersey Devils before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-Washington Capitals at Calgary Flames — 3:40 PM ET
-Bookmaker: DraftKings
-Moneyline: Washington Capitals -162 / Calgary Flames +136
-Spread: Washington Capitals -1.5 (+154) / Calgary Flames +1.5 (-185)
-Total: +6.5 (Over +100 / Under -120)
-Market read:
-- Washington Capitals carries an implied win probability of approximately 61.8% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Washington Capitals before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-Tampa Bay Lightning at Ottawa Senators — 7:00 PM ET
-Bookmaker: DraftKings
-Moneyline: Tampa Bay Lightning +130 / Ottawa Senators -155
-Spread: Tampa Bay Lightning +1.5 (-218) / Ottawa Senators -1.5 (+180)
-Total: +5.5 (Over -102 / Under -118)
-Market read:
-- Ottawa Senators carries an implied win probability of approximately 60.8% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Ottawa Senators before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-Toronto Maple Leafs at Carolina Hurricanes — 7:10 PM ET
-Bookmaker: DraftKings
-Moneyline: Toronto Maple Leafs +230 / Carolina Hurricanes -285
-Spread: Toronto Maple Leafs +1.5 (-105) / Carolina Hurricanes -1.5 (-115)
-Total: +6.5 (Over -110 / Under -110)
-Market read:
-- Carolina Hurricanes carries an implied win probability of approximately 74.0% based on the listed moneyline.
-- The moneyline shows how strongly the market is leaning toward Carolina Hurricanes before lineup, injury and late-news adjustments.
-- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
-
-Colorado Avalanche at New York Rangers — 7:10 PM ET
-Bookmaker: DraftKings
-Moneyline: Colorado Avalanche -148 / New York Rangers +124
-Spread: Colorado Avalanche -1.5 (+170) / New York Rangers +1.5 (-205)
-Total: +6.5 (Over +114 / Under -135)
+Moneyline: Colorado Avalanche -148 / New York Islanders +124
+Spread: Colorado Avalanche -1.5 (+180) / New York Islanders +1.5 (-218)
+Total: +6.5 (Over -108 / Under -112)
 Market read:
 - Colorado Avalanche carries an implied win probability of approximately 59.7% based on the listed moneyline.
 - The moneyline shows how strongly the market is leaning toward Colorado Avalanche before lineup, injury and late-news adjustments.
+- The spread gives reporters a cleaner read on expected margin than the moneyline alone.
+
+Columbus Blue Jackets at Tampa Bay Lightning — 7:10 PM ET
+Bookmaker: DraftKings
+Moneyline: Columbus Blue Jackets +136 / Tampa Bay Lightning -162
+Spread: Columbus Blue Jackets +1.5 (-192) / Tampa Bay Lightning -1.5 (+160)
+Total: +6.5 (Over +110 / Under -130)
+Market read:
+- Tampa Bay Lightning carries an implied win probability of approximately 61.8% based on the listed moneyline.
+- The moneyline shows how strongly the market is leaning toward Tampa Bay Lightning before lineup, injury and late-news adjustments.
 - The spread gives reporters a cleaner read on expected margin than the moneyline alone.
 
 BETTING MARKET NOTE
 Odds are a market signal, not a prediction guarantee. Moneylines show implied win probability, spreads show expected margin, and totals frame the scoring environment. Lines may move quickly and can vary by sportsbook.
 
 This report is an automated betting-market summary intended to support, not replace, human sports journalism. It is not betting advice.
-Generated: 2026-12-05 03:28:08 PM ET
+Generated: 2026-12-06 03:29:30 PM ET
