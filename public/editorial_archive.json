@@ -1,21 +1,75 @@
 {
   "site": "Global Betting Report",
-  "generatedAt": "2026-12-08T01:58:21.098118Z",
-  "storyCount": 735,
+  "generatedAt": "2026-12-08T23:31:40.339731Z",
+  "storyCount": 739,
   "stories": [
     {
-      "slug": "2026-12-08-san-antonio-spurs-at-memphis-grizzlies",
-      "title": "NBA: San Antonio Spurs priced as heavy favorite vs Memphis Grizzlies (-354)",
-      "label": "NBA",
-      "summary": "San Antonio Spurs carries an implied win probability of approximately 78.0% based on the listed moneyline.",
+      "slug": "2026-12-08-tennessee-titans-at-detroit-lions",
+      "title": "NFL: Detroit Lions priced as heavy favorite vs Tennessee Titans (-432)",
+      "label": "NFL",
+      "summary": "Detroit Lions carries an implied win probability of approximately 81.2% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
+      "reportDate": "2026-12-08",
+      "game": "Tennessee Titans at Detroit Lions",
+      "market": [
+        "Favorite: Detroit Lions -432 (81.2% implied).",
+        "Spread: Tennessee Titans +7.5 (-104) / Detroit Lions -7.5 (-115).",
+        "Total: +54.5 (Over -120 / Under +100); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Detroit Lions before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2026-12-08-south-alabama-jaguars-at-fresno-state-bulldogs",
+      "title": "College Football: Fresno State Bulldogs priced as clear favorite vs South Alabama Jaguars (-215)",
+      "label": "College Football",
+      "summary": "Fresno State Bulldogs carries an implied win probability of approximately 68.3% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
+      "reportDate": "2026-12-08",
+      "game": "South Alabama Jaguars at Fresno State Bulldogs",
+      "market": [
+        "Favorite: Fresno State Bulldogs -215 (68.3% implied).",
+        "Spread: South Alabama Jaguars +5.5 (-106) / Fresno State Bulldogs -5.5 (-114).",
+        "Total: +55.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Fresno State Bulldogs before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2026-12-08-san-antonio-spurs-at-memphis-grizzlies",
+      "title": "NBA: San Antonio Spurs priced as heavy favorite vs Memphis Grizzlies (-395)",
+      "label": "NBA",
+      "summary": "San Antonio Spurs carries an implied win probability of approximately 79.8% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "San Antonio Spurs at Memphis Grizzlies",
       "market": [
-        "Favorite: San Antonio Spurs -354 (78.0% implied).",
-        "Spread: San Antonio Spurs -8.5 (-112) / Memphis Grizzlies +8.5 (-108).",
-        "Total: +219.5 (Over -108 / Under -112); elevated run-scoring baseball environment."
+        "Favorite: San Antonio Spurs -395 (79.8% implied).",
+        "Spread: San Antonio Spurs -9.5 (-115) / Memphis Grizzlies +9.5 (-105).",
+        "Total: +216.5 (Over -116 / Under -105); elevated run-scoring baseball environment."
       ],
       "impliedProbability": [],
       "whyItMatters": [
@@ -32,16 +86,16 @@
     },
     {
       "slug": "2026-12-08-north-texas-mean-green-at-buffalo-bulls",
-      "title": "College Football: North Texas Mean Green priced as heavy favorite vs Buffalo Bulls (-430)",
+      "title": "College Football: North Texas Mean Green priced as heavy favorite vs Buffalo Bulls (-465)",
       "label": "College Football",
-      "summary": "North Texas Mean Green carries an implied win probability of approximately 81.1% based on the listed moneyline.",
+      "summary": "North Texas Mean Green carries an implied win probability of approximately 82.3% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "North Texas Mean Green at Buffalo Bulls",
       "market": [
-        "Favorite: North Texas Mean Green -430 (81.1% implied).",
-        "Spread: North Texas Mean Green -10.5 (-114) / Buffalo Bulls +10.5 (-106).",
+        "Favorite: North Texas Mean Green -465 (82.3% implied).",
+        "Spread: North Texas Mean Green -11.5 (-114) / Buffalo Bulls +11.5 (-106).",
         "Total: +57.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
       ],
       "impliedProbability": [],
@@ -59,16 +113,16 @@
     },
     {
       "slug": "2026-12-08-new-orleans-saints-at-carolina-panthers",
-      "title": "NFL: Carolina Panthers priced as heavy favorite vs New Orleans Saints (-258)",
+      "title": "NFL: Carolina Panthers priced as heavy favorite vs New Orleans Saints (-255)",
       "label": "NFL",
-      "summary": "Carolina Panthers carries an implied win probability of approximately 72.1% based on the listed moneyline.",
+      "summary": "Carolina Panthers carries an implied win probability of approximately 71.8% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "New Orleans Saints at Carolina Panthers",
       "market": [
-        "Favorite: Carolina Panthers -258 (72.1% implied).",
-        "Spread: New Orleans Saints +5.5 (-103) / Carolina Panthers -5.5 (-116).",
+        "Favorite: Carolina Panthers -255 (71.8% implied).",
+        "Spread: New Orleans Saints +5.5 (-108) / Carolina Panthers -5.5 (-111).",
         "Total: +45.5 (Over -120 / Under +100); elevated run-scoring baseball environment."
       ],
       "impliedProbability": [],
@@ -86,17 +140,17 @@
     },
     {
       "slug": "2026-12-08-minnesota-vikings-at-new-england-patriots",
-      "title": "NFL: Minnesota Vikings priced as heavy favorite vs New England Patriots (-246)",
+      "title": "NFL: Minnesota Vikings priced as heavy favorite vs New England Patriots (-226)",
       "label": "NFL",
-      "summary": "Minnesota Vikings carries an implied win probability of approximately 71.1% based on the listed moneyline.",
+      "summary": "Minnesota Vikings carries an implied win probability of approximately 69.3% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "Minnesota Vikings at New England Patriots",
       "market": [
-        "Favorite: Minnesota Vikings -246 (71.1% implied).",
-        "Spread: Minnesota Vikings -5.5 (-105) / New England Patriots +5.5 (-114).",
-        "Total: +39.5 (Over -111 / Under -108); elevated run-scoring baseball environment."
+        "Favorite: Minnesota Vikings -226 (69.3% implied).",
+        "Spread: Minnesota Vikings -4.5 (-119) / New England Patriots +4.5 (-101).",
+        "Total: +39.5 (Over -107 / Under -112); elevated run-scoring baseball environment."
       ],
       "impliedProbability": [],
       "whyItMatters": [
@@ -144,7 +198,7 @@
       "label": "College Football",
       "summary": "Tulsa Golden Hurricane carries an implied win probability of approximately 74.0% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "Kennesaw State Owls at Tulsa Golden Hurricane",
       "market": [
@@ -155,6 +209,33 @@
       "impliedProbability": [],
       "whyItMatters": [
         "The moneyline shows how strongly the market is leaning toward Tulsa Golden Hurricane before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2026-12-08-iowa-hawkeyes-at-tennessee-volunteers",
+      "title": "College Football: Tennessee Volunteers priced as clear favorite vs Iowa Hawkeyes (-194)",
+      "label": "College Football",
+      "summary": "Tennessee Volunteers carries an implied win probability of approximately 66.0% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
+      "reportDate": "2026-12-08",
+      "game": "Iowa Hawkeyes at Tennessee Volunteers",
+      "market": [
+        "Favorite: Tennessee Volunteers -194 (66.0% implied).",
+        "Spread: Iowa Hawkeyes +4.5 (-115) / Tennessee Volunteers -4.5 (-105).",
+        "Total: +37.5 (Over -108 / Under -112); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Tennessee Volunteers before lineup, injury and late-news adjustments.",
         "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
         "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
       ],
@@ -194,17 +275,17 @@
     },
     {
       "slug": "2026-12-08-cincinnati-bearcats-at-alabama-crimson-tide",
-      "title": "College Football: Alabama Crimson Tide priced as heavy favorite vs Cincinnati Bearcats (-500)",
+      "title": "College Football: Alabama Crimson Tide priced as heavy favorite vs Cincinnati Bearcats (-550)",
       "label": "College Football",
-      "summary": "Alabama Crimson Tide carries an implied win probability of approximately 83.3% based on the listed moneyline.",
+      "summary": "Alabama Crimson Tide carries an implied win probability of approximately 84.6% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "Cincinnati Bearcats at Alabama Crimson Tide",
       "market": [
-        "Favorite: Alabama Crimson Tide -500 (83.3% implied).",
+        "Favorite: Alabama Crimson Tide -550 (84.6% implied).",
         "Spread: Cincinnati Bearcats +13.5 (-110) / Alabama Crimson Tide -13.5 (-110).",
-        "Total: +54.5 (Over -115 / Under -105); elevated run-scoring baseball environment."
+        "Total: +54.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
       ],
       "impliedProbability": [],
       "whyItMatters": [
@@ -221,15 +302,15 @@
     },
     {
       "slug": "2026-12-08-chicago-bears-at-miami-dolphins",
-      "title": "NFL: Chicago Bears priced as heavy favorite vs Miami Dolphins (-2100)",
+      "title": "NFL: Chicago Bears priced as heavy favorite vs Miami Dolphins (-2200)",
       "label": "NFL",
-      "summary": "Chicago Bears carries an implied win probability of approximately 95.5% based on the listed moneyline.",
+      "summary": "Chicago Bears carries an implied win probability of approximately 95.7% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "Chicago Bears at Miami Dolphins",
       "market": [
-        "Favorite: Chicago Bears -2100 (95.5% implied).",
+        "Favorite: Chicago Bears -2200 (95.7% implied).",
         "Spread: Chicago Bears -16.5 (-117) / Miami Dolphins +16.5 (-103).",
         "Total: +43.5 (Over -102 / Under -118); elevated run-scoring baseball environment."
       ],
@@ -301,18 +382,45 @@
       "storyAngles": []
     },
     {
-      "slug": "2026-12-08-atlanta-falcons-at-cleveland-browns",
-      "title": "NFL: Cleveland Browns priced as heavy favorite vs Atlanta Falcons (-222)",
-      "label": "NFL",
-      "summary": "Cleveland Browns carries an implied win probability of approximately 68.9% based on the listed moneyline.",
+      "slug": "2026-12-08-boston-celtics-at-atlanta-hawks",
+      "title": "NBA: Boston Celtics priced as clear favorite vs Atlanta Hawks (-205)",
+      "label": "NBA",
+      "summary": "Boston Celtics carries an implied win probability of approximately 67.2% based on the listed moneyline.",
       "sourceUrl": "",
-      "publishedAt": "2026-12-08T01:58:21.098118Z",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
+      "reportDate": "2026-12-08",
+      "game": "Boston Celtics at Atlanta Hawks",
+      "market": [
+        "Favorite: Boston Celtics -205 (67.2% implied).",
+        "Spread: Boston Celtics -5.5 (-107) / Atlanta Hawks +5.5 (-113).",
+        "Total: +217.5 (Over -107 / Under -113); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Boston Celtics before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2026-12-08-atlanta-falcons-at-cleveland-browns",
+      "title": "NFL: Cleveland Browns priced as heavy favorite vs Atlanta Falcons (-227)",
+      "label": "NFL",
+      "summary": "Cleveland Browns carries an implied win probability of approximately 69.4% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2026-12-08T23:31:40.339731Z",
       "reportDate": "2026-12-08",
       "game": "Atlanta Falcons at Cleveland Browns",
       "market": [
-        "Favorite: Cleveland Browns -222 (68.9% implied).",
+        "Favorite: Cleveland Browns -227 (69.4% implied).",
         "Spread: Atlanta Falcons +4.5 (-111) / Cleveland Browns -4.5 (-108).",
-        "Total: +36.5 (Over -116 / Under -103); elevated run-scoring baseball environment."
+        "Total: +36.5 (Over -102 / Under -117); elevated run-scoring baseball environment."
       ],
       "impliedProbability": [],
       "whyItMatters": [
