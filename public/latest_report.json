@@ -2,12 +2,12 @@
   "site": "Global Betting Report",
   "vertical": "Betting",
   "title": "Global Betting Report",
-  "headline": "NFL: Kansas City Chiefs priced as heavy favorite vs New England Patriots (-630)",
+  "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-361)",
   "snapshot": "A full multi-league betting board is live, giving the desk enough volume to compare favorites, totals and matchup pricing.",
-  "updated_at": "2026-12-21T21:02:45.220775Z",
-  "generated_at": "2026-12-21T21:02:45.220775Z",
+  "updated_at": "2026-12-22T19:18:32.665504Z",
+  "generated_at": "2026-12-22T19:18:32.665504Z",
   "freshness": {
-    "last_checked": "2026-12-21 04:02:45 PM ET",
+    "last_checked": "2026-12-22 02:18:32 PM ET",
     "sports_checked": [
       "NFL",
       "College Football",
@@ -15,7 +15,7 @@
       "NBA",
       "NHL"
     ],
-    "total_games_checked": 85,
+    "total_games_checked": 77,
     "total_market_cards": 12,
     "odds_api_key_found": true,
     "source": "The Odds API v4"
@@ -35,8 +35,8 @@
   },
   "live_newsroom": [
     {
-      "headline": "Patriots vs Chiefs MNF Prediction",
-      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026",
+      "headline": "Our Top College Football Picks for Dec. 22",
+      "url": "https://www.covers.com/ncaaf/top-picks-dec-22-2026",
       "snapshot": "Betting coverage from Covers.",
       "source_name": "Covers",
       "story_type": "betting_news",
@@ -45,8 +45,8 @@
       "what_to_watch": []
     },
     {
-      "headline": "Patriots vs Chiefs Prop Picks",
-      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-props-best-bets-week-15-2026",
+      "headline": "College Football Moneyline Picks This Week",
+      "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-21-to-26-2026",
       "snapshot": "Betting coverage from Covers.",
       "source_name": "Covers",
       "story_type": "betting_news",
@@ -55,8 +55,8 @@
       "what_to_watch": []
     },
     {
-      "headline": "Patriots vs Chiefs Touchdown Picks",
-      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-anytime-touchdown-props-week-15-2026",
+      "headline": "Toledo vs Georgia Southern Predictions",
+      "url": "https://www.covers.com/ncaaf/toledo-vs-georgia-southern-prediction-picks-best-bets-odds-tonight-dec-22-2026",
       "snapshot": "Betting coverage from Covers.",
       "source_name": "Covers",
       "story_type": "betting_news",
@@ -65,8 +65,8 @@
       "what_to_watch": []
     },
     {
-      "headline": "Patriots vs Chiefs Combos",
-      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-parlays-combos-week-15-2026",
+      "headline": "Arizona State vs Washington Predictions",
+      "url": "https://www.covers.com/ncaaf/arizona-state-vs-washington-prediction-picks-dec-22-2026",
       "snapshot": "Betting coverage from Covers.",
       "source_name": "Covers",
       "story_type": "betting_news",
@@ -75,8 +75,8 @@
       "what_to_watch": []
     },
     {
-      "headline": "Patriots vs Chiefs Score Prediction: Monday Night Football",
-      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-score-prediction-ai-picks-week-15-2026",
+      "headline": "Stanford vs Oregon State Predictions",
+      "url": "https://www.covers.com/ncaaf/stanford-vs-oregon-state-prediction-picks-odds-dec-23-2026",
       "snapshot": "Betting coverage from Covers.",
       "source_name": "Covers",
       "story_type": "betting_news",
@@ -115,40 +115,15 @@
       "what_to_watch": []
     },
     {
-      "headline": "NFL: Kansas City Chiefs priced as heavy favorite vs New England Patriots (-630)",
-      "snapshot": "Kansas City Chiefs carries an implied win probability of approximately 86.3% based on the listed moneyline.",
+      "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-361)",
+      "snapshot": "Houston Texans carries an implied win probability of approximately 78.3% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-new-england-patriots-at-kansas-city-chiefs",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-houston-texans-at-philadelphia-eagles",
       "league": "NFL",
       "key_data": [
-        "Favorite: Kansas City Chiefs -630 (86.3% implied).",
-        "Spread: New England Patriots +10.5 (-109) / Kansas City Chiefs -10.5 (-110).",
-        "Total: +36.5 (Over -113 / Under -106); elevated run-scoring baseball environment."
-      ],
-      "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Kansas City Chiefs before lineup, injury and late-news adjustments.",
-        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-      ],
-      "what_to_watch": [
-        "Line movement after injury, lineup, weather or starting-goalie news.",
-        "Whether the favorite price gets shorter or drifts back toward the underdog.",
-        "Whether the total moves enough to change the expected game environment."
-      ],
-      "updated_at": "2026-12-21 04:02:44 PM ET",
-      "source_url": "https://www.espn.com/nfl/scoreboard",
-      "source_name": "The Odds API v4"
-    },
-    {
-      "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-326)",
-      "snapshot": "Houston Texans carries an implied win probability of approximately 76.5% based on the listed moneyline.",
-      "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-houston-texans-at-philadelphia-eagles",
-      "league": "NFL",
-      "key_data": [
-        "Favorite: Houston Texans -326 (76.5% implied).",
-        "Spread: Houston Texans -7 (-106) / Philadelphia Eagles +7 (-113).",
-        "Total: +36.5 (Over -116 / Under -103); elevated run-scoring baseball environment."
+        "Favorite: Houston Texans -361 (78.3% implied).",
+        "Spread: Houston Texans -7 (-112) / Philadelphia Eagles +7 (-107).",
+        "Total: +36.5 (Over -108 / Under -111); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Houston Texans before lineup, injury and late-news adjustments.",
@@ -160,20 +135,20 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "source_url": "https://www.espn.com/nfl/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "NFL: Cincinnati Bengals priced as heavy favorite vs Indianapolis Colts (-377)",
-      "snapshot": "Cincinnati Bengals carries an implied win probability of approximately 79.0% based on the listed moneyline.",
+      "headline": "NFL: Cincinnati Bengals priced as heavy favorite vs Indianapolis Colts (-330)",
+      "snapshot": "Cincinnati Bengals carries an implied win probability of approximately 76.7% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-cincinnati-bengals-at-indianapolis-colts",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-cincinnati-bengals-at-indianapolis-colts",
       "league": "NFL",
       "key_data": [
-        "Favorite: Cincinnati Bengals -377 (79.0% implied).",
-        "Spread: Cincinnati Bengals -7 (-112) / Indianapolis Colts +7 (-107).",
-        "Total: +53.5 (Over -109 / Under -110); elevated run-scoring baseball environment."
+        "Favorite: Cincinnati Bengals -330 (76.7% implied).",
+        "Spread: Cincinnati Bengals -7 (-109) / Indianapolis Colts +7 (-110).",
+        "Total: +53.5 (Over -114 / Under -105); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Cincinnati Bengals before lineup, injury and late-news adjustments.",
@@ -185,20 +160,20 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "source_url": "https://www.espn.com/nfl/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "NFL: Minnesota Vikings priced as heavy favorite vs Washington Commanders (-322)",
-      "snapshot": "Minnesota Vikings carries an implied win probability of approximately 76.3% based on the listed moneyline.",
+      "headline": "NFL: Minnesota Vikings priced as heavy favorite vs Washington Commanders (-314)",
+      "snapshot": "Minnesota Vikings carries an implied win probability of approximately 75.8% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-washington-commanders-at-minnesota-vikings",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-washington-commanders-at-minnesota-vikings",
       "league": "NFL",
       "key_data": [
-        "Favorite: Minnesota Vikings -322 (76.3% implied).",
-        "Spread: Washington Commanders +7 (-114) / Minnesota Vikings -7 (-105).",
-        "Total: +41.5 (Over -112 / Under -107); elevated run-scoring baseball environment."
+        "Favorite: Minnesota Vikings -314 (75.8% implied).",
+        "Spread: Washington Commanders +7 (-111) / Minnesota Vikings -7 (-108).",
+        "Total: +42.5 (Over -109 / Under -111); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Minnesota Vikings before lineup, injury and late-news adjustments.",
@@ -210,20 +185,20 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "source_url": "https://www.espn.com/nfl/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-450)",
-      "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 81.8% based on the listed moneyline.",
+      "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-480)",
+      "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 82.8% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-toledo-rockets-at-georgia-southern-eagles",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-toledo-rockets-at-georgia-southern-eagles",
       "league": "College Football",
       "key_data": [
-        "Favorite: Georgia Southern Eagles -450 (81.8% implied).",
-        "Spread: Toledo Rockets +10.5 (-105) / Georgia Southern Eagles -10.5 (-115).",
-        "Total: +53.5 (Over -105 / Under -115); elevated run-scoring baseball environment."
+        "Favorite: Georgia Southern Eagles -480 (82.8% implied).",
+        "Spread: Toledo Rockets +10.5 (-104) / Georgia Southern Eagles -10.5 (-116).",
+        "Total: +50.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Georgia Southern Eagles before lineup, injury and late-news adjustments.",
@@ -235,20 +210,20 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "source_url": "https://www.espn.com/college-football/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "College Football: Washington Huskies priced as heavy favorite vs Arizona State Sun Devils (-335)",
-      "snapshot": "Washington Huskies carries an implied win probability of approximately 77.0% based on the listed moneyline.",
+      "headline": "College Football: Washington Huskies priced as heavy favorite vs Arizona State Sun Devils (-365)",
+      "snapshot": "Washington Huskies carries an implied win probability of approximately 78.5% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-arizona-state-sun-devils-at-washington-huskies",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-arizona-state-sun-devils-at-washington-huskies",
       "league": "College Football",
       "key_data": [
-        "Favorite: Washington Huskies -335 (77.0% implied).",
-        "Spread: Arizona State Sun Devils +9.5 (-110) / Washington Huskies -9.5 (-110).",
-        "Total: +49.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
+        "Favorite: Washington Huskies -365 (78.5% implied).",
+        "Spread: Arizona State Sun Devils +9.5 (-105) / Washington Huskies -9.5 (-115).",
+        "Total: +47.5 (Over -105 / Under -115); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Washington Huskies before lineup, injury and late-news adjustments.",
@@ -260,20 +235,20 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "source_url": "https://www.espn.com/college-football/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "College Football: Air Force Falcons priced as heavy favorite vs UTSA Roadrunners (-335)",
-      "snapshot": "Air Force Falcons carries an implied win probability of approximately 77.0% based on the listed moneyline.",
+      "headline": "College Football: Air Force Falcons priced as heavy favorite vs UTSA Roadrunners (-365)",
+      "snapshot": "Air Force Falcons carries an implied win probability of approximately 78.5% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-utsa-roadrunners-at-air-force-falcons",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-utsa-roadrunners-at-air-force-falcons",
       "league": "College Football",
       "key_data": [
-        "Favorite: Air Force Falcons -335 (77.0% implied).",
-        "Spread: UTSA Roadrunners +9.5 (-105) / Air Force Falcons -9.5 (-115).",
-        "Total: +54.5 (Over -112 / Under -108); elevated run-scoring baseball environment."
+        "Favorite: Air Force Falcons -365 (78.5% implied).",
+        "Spread: UTSA Roadrunners +9.5 (+100) / Air Force Falcons -9.5 (-120).",
+        "Total: +54.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Air Force Falcons before lineup, injury and late-news adjustments.",
@@ -285,23 +260,23 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "source_url": "https://www.espn.com/college-football/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "NBA: Orlando Magic priced as heavy favorite vs Sacramento Kings (-480)",
-      "snapshot": "Orlando Magic carries an implied win probability of approximately 82.8% based on the listed moneyline.",
+      "headline": "NBA: Los Angeles Lakers priced as heavy favorite vs Philadelphia 76ers (-290)",
+      "snapshot": "Los Angeles Lakers carries an implied win probability of approximately 74.4% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-sacramento-kings-at-orlando-magic",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-philadelphia-76ers-at-los-angeles-lakers",
       "league": "NBA",
       "key_data": [
-        "Favorite: Orlando Magic -480 (82.8% implied).",
-        "Spread: Sacramento Kings +11.5 (-106) / Orlando Magic -11.5 (-114).",
-        "Total: +216.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
+        "Favorite: Los Angeles Lakers -290 (74.4% implied).",
+        "Spread: Philadelphia 76ers +7.5 (-108) / Los Angeles Lakers -7.5 (-112).",
+        "Total: +227.5 (Over -110 / Under -110); high-scoring basketball environment."
       ],
       "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Orlando Magic before lineup, injury and late-news adjustments.",
+        "The moneyline shows how strongly the market is leaning toward Los Angeles Lakers before lineup, injury and late-news adjustments.",
         "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
         "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
       ],
@@ -310,23 +285,23 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:45 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "source_url": "https://www.espn.com/nba/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "NBA: Portland Trail Blazers priced as heavy favorite vs Brooklyn Nets (-350)",
-      "snapshot": "Portland Trail Blazers carries an implied win probability of approximately 77.8% based on the listed moneyline.",
+      "headline": "NFL: Chicago Bears priced as clear favorite vs Green Bay Packers (-187)",
+      "snapshot": "Chicago Bears carries an implied win probability of approximately 65.2% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-portland-trail-blazers-at-brooklyn-nets",
-      "league": "NBA",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-green-bay-packers-at-chicago-bears",
+      "league": "NFL",
       "key_data": [
-        "Favorite: Portland Trail Blazers -350 (77.8% implied).",
-        "Spread: Portland Trail Blazers -9.5 (-105) / Brooklyn Nets +9.5 (-115).",
-        "Total: +219.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
+        "Favorite: Chicago Bears -187 (65.2% implied).",
+        "Spread: Green Bay Packers +3.5 (-112) / Chicago Bears -3.5 (-107).",
+        "Total: +48.5 (Over -112 / Under -107); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Portland Trail Blazers before lineup, injury and late-news adjustments.",
+        "The moneyline shows how strongly the market is leaning toward Chicago Bears before lineup, injury and late-news adjustments.",
         "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
         "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
       ],
@@ -335,23 +310,23 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:45 PM ET",
-      "source_url": "https://www.espn.com/nba/scoreboard",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
+      "source_url": "https://www.espn.com/nfl/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "headline": "NBA: Miami Heat priced as heavy favorite vs Chicago Bulls (-270)",
-      "snapshot": "Miami Heat carries an implied win probability of approximately 73.0% based on the listed moneyline.",
+      "headline": "NFL: Seattle Seahawks priced as clear favorite vs Los Angeles Rams (-192)",
+      "snapshot": "Seattle Seahawks carries an implied win probability of approximately 65.8% based on the listed moneyline.",
       "source": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-chicago-bulls-at-miami-heat",
-      "league": "NBA",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-los-angeles-rams-at-seattle-seahawks",
+      "league": "NFL",
       "key_data": [
-        "Favorite: Miami Heat -270 (73.0% implied).",
-        "Spread: Chicago Bulls +7.5 (-110) / Miami Heat -7.5 (-110).",
-        "Total: +235.5 (Over -110 / Under -110); high-scoring basketball environment."
+        "Favorite: Seattle Seahawks -192 (65.8% implied).",
+        "Spread: Los Angeles Rams +3.5 (-109) / Seattle Seahawks -3.5 (-110).",
+        "Total: +40.5 (Over -113 / Under -106); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Miami Heat before lineup, injury and late-news adjustments.",
+        "The moneyline shows how strongly the market is leaning toward Seattle Seahawks before lineup, injury and late-news adjustments.",
         "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
         "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
       ],
@@ -360,14 +335,39 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "updated_at": "2026-12-21 04:02:45 PM ET",
-      "source_url": "https://www.espn.com/nba/scoreboard",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
+      "source_url": "https://www.espn.com/nfl/scoreboard",
+      "source_name": "The Odds API v4"
+    },
+    {
+      "headline": "College Football: Delaware Blue Hens priced as clear favorite vs Miami (OH) RedHawks (-188)",
+      "snapshot": "Delaware Blue Hens carries an implied win probability of approximately 65.3% based on the listed moneyline.",
+      "source": "The Odds API v4",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-delaware-blue-hens-at-miami-oh-redhawks",
+      "league": "College Football",
+      "key_data": [
+        "Favorite: Delaware Blue Hens -188 (65.3% implied).",
+        "Spread: Delaware Blue Hens -3.5 (-114) / Miami (OH) RedHawks +3.5 (-114).",
+        "Total: +41.5 (Over +100 / Under -132); elevated run-scoring baseball environment."
+      ],
+      "why_it_matters": [
+        "The moneyline shows how strongly the market is leaning toward Delaware Blue Hens before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "what_to_watch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "updated_at": "2026-12-22 02:18:32 PM ET",
+      "source_url": "https://www.espn.com/college-football/scoreboard",
       "source_name": "The Odds API v4"
     }
   ],
   "editor_signals": [
-    "Lead market: NFL: Kansas City Chiefs priced as heavy favorite vs New England Patriots (-630)",
-    "Total games checked: 85.",
+    "Lead market: NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-361)",
+    "Total games checked: 77.",
     "Cards prioritize implied probability, expected margin and scoring environment instead of raw odds alone.",
     "Betting context should remain descriptive and journalist-facing, not prescriptive wagering advice.",
     "Active sports on board: College Football, MLB, NBA, NFL, NHL."
@@ -376,50 +376,14 @@
     {
       "league": "NFL",
       "title": "NFL Betting Market",
-      "headline": "NFL: Kansas City Chiefs priced as heavy favorite vs New England Patriots (-630)",
-      "snapshot": "Kansas City Chiefs carries an implied win probability of approximately 86.3% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-new-england-patriots-at-kansas-city-chiefs",
+      "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-361)",
+      "snapshot": "Houston Texans carries an implied win probability of approximately 78.3% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-houston-texans-at-philadelphia-eagles",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Kansas City Chiefs -630 (86.3% implied).",
-        "Spread: New England Patriots +10.5 (-109) / Kansas City Chiefs -10.5 (-110).",
-        "Total: +36.5 (Over -113 / Under -106); elevated run-scoring baseball environment."
-      ],
-      "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Kansas City Chiefs before lineup, injury and late-news adjustments.",
-        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-      ],
-      "what_to_watch": [
-        "Line movement after injury, lineup, weather or starting-goalie news.",
-        "Whether the favorite price gets shorter or drifts back toward the underdog.",
-        "Whether the total moves enough to change the expected game environment."
-      ],
-      "priority_score": 126,
-      "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:44 PM ET",
-      "verified_markets": [
-        "moneyline",
-        "spread",
-        "total"
-      ],
-      "bookmaker": "DraftKings",
-      "matchup": "New England Patriots at Kansas City Chiefs",
-      "start_time": "8:15 PM ET",
-      "source_url": "https://www.espn.com/nfl/scoreboard",
-      "source_name": "The Odds API v4"
-    },
-    {
-      "league": "NFL",
-      "title": "NFL Betting Market",
-      "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-326)",
-      "snapshot": "Houston Texans carries an implied win probability of approximately 76.5% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-houston-texans-at-philadelphia-eagles",
-      "source_label": "The Odds API v4",
-      "key_data": [
-        "Favorite: Houston Texans -326 (76.5% implied).",
-        "Spread: Houston Texans -7 (-106) / Philadelphia Eagles +7 (-113).",
-        "Total: +36.5 (Over -116 / Under -103); elevated run-scoring baseball environment."
+        "Favorite: Houston Texans -361 (78.3% implied).",
+        "Spread: Houston Texans -7 (-112) / Philadelphia Eagles +7 (-107).",
+        "Total: +36.5 (Over -108 / Under -111); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Houston Texans before lineup, injury and late-news adjustments.",
@@ -433,7 +397,7 @@
       ],
       "priority_score": 126,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
@@ -448,14 +412,14 @@
     {
       "league": "NFL",
       "title": "NFL Betting Market",
-      "headline": "NFL: Cincinnati Bengals priced as heavy favorite vs Indianapolis Colts (-377)",
-      "snapshot": "Cincinnati Bengals carries an implied win probability of approximately 79.0% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-cincinnati-bengals-at-indianapolis-colts",
+      "headline": "NFL: Cincinnati Bengals priced as heavy favorite vs Indianapolis Colts (-330)",
+      "snapshot": "Cincinnati Bengals carries an implied win probability of approximately 76.7% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-cincinnati-bengals-at-indianapolis-colts",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Cincinnati Bengals -377 (79.0% implied).",
-        "Spread: Cincinnati Bengals -7 (-112) / Indianapolis Colts +7 (-107).",
-        "Total: +53.5 (Over -109 / Under -110); elevated run-scoring baseball environment."
+        "Favorite: Cincinnati Bengals -330 (76.7% implied).",
+        "Spread: Cincinnati Bengals -7 (-109) / Indianapolis Colts +7 (-110).",
+        "Total: +53.5 (Over -114 / Under -105); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Cincinnati Bengals before lineup, injury and late-news adjustments.",
@@ -469,7 +433,7 @@
       ],
       "priority_score": 126,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
@@ -484,14 +448,14 @@
     {
       "league": "NFL",
       "title": "NFL Betting Market",
-      "headline": "NFL: Minnesota Vikings priced as heavy favorite vs Washington Commanders (-322)",
-      "snapshot": "Minnesota Vikings carries an implied win probability of approximately 76.3% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-washington-commanders-at-minnesota-vikings",
+      "headline": "NFL: Minnesota Vikings priced as heavy favorite vs Washington Commanders (-314)",
+      "snapshot": "Minnesota Vikings carries an implied win probability of approximately 75.8% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-washington-commanders-at-minnesota-vikings",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Minnesota Vikings -322 (76.3% implied).",
-        "Spread: Washington Commanders +7 (-114) / Minnesota Vikings -7 (-105).",
-        "Total: +41.5 (Over -112 / Under -107); elevated run-scoring baseball environment."
+        "Favorite: Minnesota Vikings -314 (75.8% implied).",
+        "Spread: Washington Commanders +7 (-111) / Minnesota Vikings -7 (-108).",
+        "Total: +42.5 (Over -109 / Under -111); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Minnesota Vikings before lineup, injury and late-news adjustments.",
@@ -505,7 +469,7 @@
       ],
       "priority_score": 126,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
@@ -520,14 +484,14 @@
     {
       "league": "College Football",
       "title": "College Football Betting Market",
-      "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-450)",
-      "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 81.8% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-toledo-rockets-at-georgia-southern-eagles",
+      "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-480)",
+      "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 82.8% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-toledo-rockets-at-georgia-southern-eagles",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Georgia Southern Eagles -450 (81.8% implied).",
-        "Spread: Toledo Rockets +10.5 (-105) / Georgia Southern Eagles -10.5 (-115).",
-        "Total: +53.5 (Over -105 / Under -115); elevated run-scoring baseball environment."
+        "Favorite: Georgia Southern Eagles -480 (82.8% implied).",
+        "Spread: Toledo Rockets +10.5 (-104) / Georgia Southern Eagles -10.5 (-116).",
+        "Total: +50.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Georgia Southern Eagles before lineup, injury and late-news adjustments.",
@@ -541,7 +505,7 @@
       ],
       "priority_score": 126,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
@@ -556,14 +520,14 @@
     {
       "league": "College Football",
       "title": "College Football Betting Market",
-      "headline": "College Football: Washington Huskies priced as heavy favorite vs Arizona State Sun Devils (-335)",
-      "snapshot": "Washington Huskies carries an implied win probability of approximately 77.0% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-arizona-state-sun-devils-at-washington-huskies",
+      "headline": "College Football: Washington Huskies priced as heavy favorite vs Arizona State Sun Devils (-365)",
+      "snapshot": "Washington Huskies carries an implied win probability of approximately 78.5% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-arizona-state-sun-devils-at-washington-huskies",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Washington Huskies -335 (77.0% implied).",
-        "Spread: Arizona State Sun Devils +9.5 (-110) / Washington Huskies -9.5 (-110).",
-        "Total: +49.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
+        "Favorite: Washington Huskies -365 (78.5% implied).",
+        "Spread: Arizona State Sun Devils +9.5 (-105) / Washington Huskies -9.5 (-115).",
+        "Total: +47.5 (Over -105 / Under -115); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Washington Huskies before lineup, injury and late-news adjustments.",
@@ -577,7 +541,7 @@
       ],
       "priority_score": 126,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
@@ -592,14 +556,14 @@
     {
       "league": "College Football",
       "title": "College Football Betting Market",
-      "headline": "College Football: Air Force Falcons priced as heavy favorite vs UTSA Roadrunners (-335)",
-      "snapshot": "Air Force Falcons carries an implied win probability of approximately 77.0% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-utsa-roadrunners-at-air-force-falcons",
+      "headline": "College Football: Air Force Falcons priced as heavy favorite vs UTSA Roadrunners (-365)",
+      "snapshot": "Air Force Falcons carries an implied win probability of approximately 78.5% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-utsa-roadrunners-at-air-force-falcons",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Air Force Falcons -335 (77.0% implied).",
-        "Spread: UTSA Roadrunners +9.5 (-105) / Air Force Falcons -9.5 (-115).",
-        "Total: +54.5 (Over -112 / Under -108); elevated run-scoring baseball environment."
+        "Favorite: Air Force Falcons -365 (78.5% implied).",
+        "Spread: UTSA Roadrunners +9.5 (+100) / Air Force Falcons -9.5 (-120).",
+        "Total: +54.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
         "The moneyline shows how strongly the market is leaning toward Air Force Falcons before lineup, injury and late-news adjustments.",
@@ -613,7 +577,7 @@
       ],
       "priority_score": 126,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:44 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
@@ -628,17 +592,17 @@
     {
       "league": "NBA",
       "title": "NBA Betting Market",
-      "headline": "NBA: Orlando Magic priced as heavy favorite vs Sacramento Kings (-480)",
-      "snapshot": "Orlando Magic carries an implied win probability of approximately 82.8% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-sacramento-kings-at-orlando-magic",
+      "headline": "NBA: Los Angeles Lakers priced as heavy favorite vs Philadelphia 76ers (-290)",
+      "snapshot": "Los Angeles Lakers carries an implied win probability of approximately 74.4% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-philadelphia-76ers-at-los-angeles-lakers",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Orlando Magic -480 (82.8% implied).",
-        "Spread: Sacramento Kings +11.5 (-106) / Orlando Magic -11.5 (-114).",
-        "Total: +216.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
+        "Favorite: Los Angeles Lakers -290 (74.4% implied).",
+        "Spread: Philadelphia 76ers +7.5 (-108) / Los Angeles Lakers -7.5 (-112).",
+        "Total: +227.5 (Over -110 / Under -110); high-scoring basketball environment."
       ],
       "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Orlando Magic before lineup, injury and late-news adjustments.",
+        "The moneyline shows how strongly the market is leaning toward Los Angeles Lakers before lineup, injury and late-news adjustments.",
         "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
         "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
       ],
@@ -649,32 +613,140 @@
       ],
       "priority_score": 126,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:45 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
         "total"
       ],
       "bookmaker": "FanDuel",
-      "matchup": "Sacramento Kings at Orlando Magic",
-      "start_time": "7:10 PM ET",
+      "matchup": "Philadelphia 76ers at Los Angeles Lakers",
+      "start_time": "5:00 PM ET",
       "source_url": "https://www.espn.com/nba/scoreboard",
+      "source_name": "The Odds API v4"
+    },
+    {
+      "league": "NFL",
+      "title": "NFL Betting Market",
+      "headline": "NFL: Chicago Bears priced as clear favorite vs Green Bay Packers (-187)",
+      "snapshot": "Chicago Bears carries an implied win probability of approximately 65.2% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-green-bay-packers-at-chicago-bears",
+      "source_label": "The Odds API v4",
+      "key_data": [
+        "Favorite: Chicago Bears -187 (65.2% implied).",
+        "Spread: Green Bay Packers +3.5 (-112) / Chicago Bears -3.5 (-107).",
+        "Total: +48.5 (Over -112 / Under -107); elevated run-scoring baseball environment."
+      ],
+      "why_it_matters": [
+        "The moneyline shows how strongly the market is leaning toward Chicago Bears before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "what_to_watch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "priority_score": 120,
+      "story_type": "market_signal",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
+      "verified_markets": [
+        "moneyline",
+        "spread",
+        "total"
+      ],
+      "bookmaker": "DraftKings",
+      "matchup": "Green Bay Packers at Chicago Bears",
+      "start_time": "1:00 PM ET",
+      "source_url": "https://www.espn.com/nfl/scoreboard",
+      "source_name": "The Odds API v4"
+    },
+    {
+      "league": "NFL",
+      "title": "NFL Betting Market",
+      "headline": "NFL: Seattle Seahawks priced as clear favorite vs Los Angeles Rams (-192)",
+      "snapshot": "Seattle Seahawks carries an implied win probability of approximately 65.8% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-los-angeles-rams-at-seattle-seahawks",
+      "source_label": "The Odds API v4",
+      "key_data": [
+        "Favorite: Seattle Seahawks -192 (65.8% implied).",
+        "Spread: Los Angeles Rams +3.5 (-109) / Seattle Seahawks -3.5 (-110).",
+        "Total: +40.5 (Over -113 / Under -106); elevated run-scoring baseball environment."
+      ],
+      "why_it_matters": [
+        "The moneyline shows how strongly the market is leaning toward Seattle Seahawks before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "what_to_watch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "priority_score": 120,
+      "story_type": "market_signal",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
+      "verified_markets": [
+        "moneyline",
+        "spread",
+        "total"
+      ],
+      "bookmaker": "DraftKings",
+      "matchup": "Los Angeles Rams at Seattle Seahawks",
+      "start_time": "8:15 PM ET",
+      "source_url": "https://www.espn.com/nfl/scoreboard",
+      "source_name": "The Odds API v4"
+    },
+    {
+      "league": "College Football",
+      "title": "College Football Betting Market",
+      "headline": "College Football: Delaware Blue Hens priced as clear favorite vs Miami (OH) RedHawks (-188)",
+      "snapshot": "Delaware Blue Hens carries an implied win probability of approximately 65.3% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-delaware-blue-hens-at-miami-oh-redhawks",
+      "source_label": "The Odds API v4",
+      "key_data": [
+        "Favorite: Delaware Blue Hens -188 (65.3% implied).",
+        "Spread: Delaware Blue Hens -3.5 (-114) / Miami (OH) RedHawks +3.5 (-114).",
+        "Total: +41.5 (Over +100 / Under -132); elevated run-scoring baseball environment."
+      ],
+      "why_it_matters": [
+        "The moneyline shows how strongly the market is leaning toward Delaware Blue Hens before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "what_to_watch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "priority_score": 120,
+      "story_type": "market_signal",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
+      "verified_markets": [
+        "moneyline",
+        "spread",
+        "total"
+      ],
+      "bookmaker": "FanDuel",
+      "matchup": "Delaware Blue Hens at Miami (OH) RedHawks",
+      "start_time": "1:33 PM ET",
+      "source_url": "https://www.espn.com/college-football/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
       "league": "NBA",
       "title": "NBA Betting Market",
-      "headline": "NBA: Portland Trail Blazers priced as heavy favorite vs Brooklyn Nets (-350)",
-      "snapshot": "Portland Trail Blazers carries an implied win probability of approximately 77.8% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-portland-trail-blazers-at-brooklyn-nets",
+      "headline": "NBA: Boston Celtics priced as heavy favorite vs Miami Heat (-220)",
+      "snapshot": "Boston Celtics carries an implied win probability of approximately 68.8% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-miami-heat-at-boston-celtics",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Portland Trail Blazers -350 (77.8% implied).",
-        "Spread: Portland Trail Blazers -9.5 (-105) / Brooklyn Nets +9.5 (-115).",
-        "Total: +219.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
+        "Favorite: Boston Celtics -220 (68.8% implied).",
+        "Spread: Miami Heat +6.5 (-110) / Boston Celtics -6.5 (-110).",
+        "Total: +227.5 (Over -110 / Under -110); high-scoring basketball environment."
       ],
       "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Portland Trail Blazers before lineup, injury and late-news adjustments.",
+        "The moneyline shows how strongly the market is leaning toward Boston Celtics before lineup, injury and late-news adjustments.",
         "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
         "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
       ],
@@ -683,34 +755,34 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "priority_score": 126,
+      "priority_score": 120,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:45 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
         "total"
       ],
       "bookmaker": "FanDuel",
-      "matchup": "Portland Trail Blazers at Brooklyn Nets",
-      "start_time": "7:40 PM ET",
+      "matchup": "Miami Heat at Boston Celtics",
+      "start_time": "2:30 PM ET",
       "source_url": "https://www.espn.com/nba/scoreboard",
       "source_name": "The Odds API v4"
     },
     {
-      "league": "NBA",
-      "title": "NBA Betting Market",
-      "headline": "NBA: Miami Heat priced as heavy favorite vs Chicago Bulls (-270)",
-      "snapshot": "Miami Heat carries an implied win probability of approximately 73.0% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-chicago-bulls-at-miami-heat",
+      "league": "College Football",
+      "title": "College Football Betting Market",
+      "headline": "College Football: Liberty Flames priced as clear favorite vs New Mexico Lobos (-178)",
+      "snapshot": "Liberty Flames carries an implied win probability of approximately 64.0% based on the listed moneyline.",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-liberty-flames-at-new-mexico-lobos",
       "source_label": "The Odds API v4",
       "key_data": [
-        "Favorite: Miami Heat -270 (73.0% implied).",
-        "Spread: Chicago Bulls +7.5 (-110) / Miami Heat -7.5 (-110).",
-        "Total: +235.5 (Over -110 / Under -110); high-scoring basketball environment."
+        "Favorite: Liberty Flames -178 (64.0% implied).",
+        "Spread: Liberty Flames -3.5 (-110) / New Mexico Lobos +3.5 (-110).",
+        "Total: +44.5 (Over -104 / Under -116); elevated run-scoring baseball environment."
       ],
       "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Miami Heat before lineup, injury and late-news adjustments.",
+        "The moneyline shows how strongly the market is leaning toward Liberty Flames before lineup, injury and late-news adjustments.",
         "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
         "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
       ],
@@ -719,186 +791,40 @@
         "Whether the favorite price gets shorter or drifts back toward the underdog.",
         "Whether the total moves enough to change the expected game environment."
       ],
-      "priority_score": 126,
+      "priority_score": 113,
       "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:45 PM ET",
+      "updated_at": "2026-12-22 02:18:32 PM ET",
       "verified_markets": [
         "moneyline",
         "spread",
         "total"
       ],
       "bookmaker": "FanDuel",
-      "matchup": "Chicago Bulls at Miami Heat",
-      "start_time": "7:40 PM ET",
-      "source_url": "https://www.espn.com/nba/scoreboard",
-      "source_name": "The Odds API v4"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA Betting Market",
-      "headline": "NBA: San Antonio Spurs priced as heavy favorite vs Milwaukee Bucks (-550)",
-      "snapshot": "San Antonio Spurs carries an implied win probability of approximately 84.6% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-milwaukee-bucks-at-san-antonio-spurs",
-      "source_label": "The Odds API v4",
-      "key_data": [
-        "Favorite: San Antonio Spurs -550 (84.6% implied).",
-        "Spread: Milwaukee Bucks +10.5 (-105) / San Antonio Spurs -10.5 (-115).",
-        "Total: +223.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
-      ],
-      "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward San Antonio Spurs before lineup, injury and late-news adjustments.",
-        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-      ],
-      "what_to_watch": [
-        "Line movement after injury, lineup, weather or starting-goalie news.",
-        "Whether the favorite price gets shorter or drifts back toward the underdog.",
-        "Whether the total moves enough to change the expected game environment."
-      ],
-      "priority_score": 126,
-      "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:45 PM ET",
-      "verified_markets": [
-        "moneyline",
-        "spread",
-        "total"
-      ],
-      "bookmaker": "FanDuel",
-      "matchup": "Milwaukee Bucks at San Antonio Spurs",
-      "start_time": "8:10 PM ET",
-      "source_url": "https://www.espn.com/nba/scoreboard",
-      "source_name": "The Odds API v4"
-    },
-    {
-      "league": "NBA",
-      "title": "NBA Betting Market",
-      "headline": "NBA: Minnesota Timberwolves priced as heavy favorite vs Phoenix Suns (-330)",
-      "snapshot": "Minnesota Timberwolves carries an implied win probability of approximately 76.7% based on the listed moneyline.",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-phoenix-suns-at-minnesota-timberwolves",
-      "source_label": "The Odds API v4",
-      "key_data": [
-        "Favorite: Minnesota Timberwolves -330 (76.7% implied).",
-        "Spread: Phoenix Suns +8.5 (-108) / Minnesota Timberwolves -8.5 (-112).",
-        "Total: +220.5 (Over -112 / Under -108); elevated run-scoring baseball environment."
-      ],
-      "why_it_matters": [
-        "The moneyline shows how strongly the market is leaning toward Minnesota Timberwolves before lineup, injury and late-news adjustments.",
-        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-      ],
-      "what_to_watch": [
-        "Line movement after injury, lineup, weather or starting-goalie news.",
-        "Whether the favorite price gets shorter or drifts back toward the underdog.",
-        "Whether the total moves enough to change the expected game environment."
-      ],
-      "priority_score": 126,
-      "story_type": "market_signal",
-      "updated_at": "2026-12-21 04:02:45 PM ET",
-      "verified_markets": [
-        "moneyline",
-        "spread",
-        "total"
-      ],
-      "bookmaker": "FanDuel",
-      "matchup": "Phoenix Suns at Minnesota Timberwolves",
-      "start_time": "8:10 PM ET",
-      "source_url": "https://www.espn.com/nba/scoreboard",
+      "matchup": "Liberty Flames at New Mexico Lobos",
+      "start_time": "9:00 PM ET",
+      "source_url": "https://www.espn.com/college-football/scoreboard",
       "source_name": "The Odds API v4"
     }
   ],
   "sections": {
     "nfl": {
       "title": "NFL Betting Market",
-      "headline": "NFL: Kansas City Chiefs priced as heavy favorite vs New England Patriots (-630)",
-      "snapshot": "Kansas City Chiefs carries an implied win probability of approximately 86.3% based on the listed moneyline.",
+      "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-361)",
+      "snapshot": "Houston Texans carries an implied win probability of approximately 78.3% based on the listed moneyline.",
       "cards": [
-        {
-          "id": "nfl-new-england-patriots-at-kansas-city-chiefs",
-          "sport": "NFL",
-          "title": "NFL Betting Market",
-          "headline": "NFL: Kansas City Chiefs priced as heavy favorite vs New England Patriots (-630)",
-          "snapshot": "Kansas City Chiefs carries an implied win probability of approximately 86.3% based on the listed moneyline.",
-          "matchup": "New England Patriots at Kansas City Chiefs",
-          "start_time": "8:15 PM ET",
-          "bookmaker": "DraftKings",
-          "key_data": [
-            "Favorite: Kansas City Chiefs -630 (86.3% implied).",
-            "Spread: New England Patriots +10.5 (-109) / Kansas City Chiefs -10.5 (-110).",
-            "Total: +36.5 (Over -113 / Under -106); elevated run-scoring baseball environment."
-          ],
-          "why_it_matters": [
-            "The moneyline shows how strongly the market is leaning toward Kansas City Chiefs before lineup, injury and late-news adjustments.",
-            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-          ],
-          "what_to_watch": [
-            "Line movement after injury, lineup, weather or starting-goalie news.",
-            "Whether the favorite price gets shorter or drifts back toward the underdog.",
-            "Whether the total moves enough to change the expected game environment."
-          ],
-          "priority_score": 126,
-          "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-new-england-patriots-at-kansas-city-chiefs",
-          "source_label": "The Odds API v4",
-          "market": {
-            "sport": "NFL",
-            "away_team": "New England Patriots",
-            "home_team": "Kansas City Chiefs",
-            "matchup": "New England Patriots at Kansas City Chiefs",
-            "start_time": "8:15 PM ET",
-            "bookmaker": "DraftKings",
-            "moneyline": {
-              "away_price": 463,
-              "home_price": -630,
-              "away_price_text": "+463",
-              "home_price_text": "-630",
-              "away_implied_probability": 0.17761989342806395,
-              "home_implied_probability": 0.863013698630137
-            },
-            "spread": {
-              "away_point": 10.5,
-              "home_point": -10.5,
-              "away_point_text": "+10.5",
-              "home_point_text": "-10.5",
-              "away_price": -109,
-              "home_price": -110,
-              "away_price_text": "-109",
-              "home_price_text": "-110"
-            },
-            "total": {
-              "point": 36.5,
-              "point_text": "+36.5",
-              "over_price": -113,
-              "under_price": -106,
-              "over_price_text": "-113",
-              "under_price_text": "-106",
-              "environment": "elevated run-scoring baseball environment"
-            },
-            "has_pricing": true,
-            "url": "https://www.espn.com/nfl/scoreboard"
-          },
-          "updated_at": "2026-12-21 04:02:44 PM ET",
-          "verified_markets": [
-            "moneyline",
-            "spread",
-            "total"
-          ],
-          "source_url": "https://www.espn.com/nfl/scoreboard",
-          "source_name": "The Odds API v4"
-        },
         {
           "id": "nfl-houston-texans-at-philadelphia-eagles",
           "sport": "NFL",
           "title": "NFL Betting Market",
-          "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-326)",
-          "snapshot": "Houston Texans carries an implied win probability of approximately 76.5% based on the listed moneyline.",
+          "headline": "NFL: Houston Texans priced as heavy favorite vs Philadelphia Eagles (-361)",
+          "snapshot": "Houston Texans carries an implied win probability of approximately 78.3% based on the listed moneyline.",
           "matchup": "Houston Texans at Philadelphia Eagles",
           "start_time": "8:15 PM ET",
           "bookmaker": "DraftKings",
           "key_data": [
-            "Favorite: Houston Texans -326 (76.5% implied).",
-            "Spread: Houston Texans -7 (-106) / Philadelphia Eagles +7 (-113).",
-            "Total: +36.5 (Over -116 / Under -103); elevated run-scoring baseball environment."
+            "Favorite: Houston Texans -361 (78.3% implied).",
+            "Spread: Houston Texans -7 (-112) / Philadelphia Eagles +7 (-107).",
+            "Total: +36.5 (Over -108 / Under -111); elevated run-scoring baseball environment."
           ],
           "why_it_matters": [
             "The moneyline shows how strongly the market is leaning toward Houston Texans before lineup, injury and late-news adjustments.",
@@ -912,7 +838,7 @@
           ],
           "priority_score": 126,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-houston-texans-at-philadelphia-eagles",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-houston-texans-at-philadelphia-eagles",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "NFL",
@@ -922,36 +848,36 @@
             "start_time": "8:15 PM ET",
             "bookmaker": "DraftKings",
             "moneyline": {
-              "away_price": -326,
-              "home_price": 264,
-              "away_price_text": "-326",
-              "home_price_text": "+264",
-              "away_implied_probability": 0.7652582159624414,
-              "home_implied_probability": 0.27472527472527475
+              "away_price": -361,
+              "home_price": 289,
+              "away_price_text": "-361",
+              "home_price_text": "+289",
+              "away_implied_probability": 0.7830802603036876,
+              "home_implied_probability": 0.2570694087403599
             },
             "spread": {
               "away_point": -7.0,
               "home_point": 7.0,
               "away_point_text": "-7",
               "home_point_text": "+7",
-              "away_price": -106,
-              "home_price": -113,
-              "away_price_text": "-106",
-              "home_price_text": "-113"
+              "away_price": -112,
+              "home_price": -107,
+              "away_price_text": "-112",
+              "home_price_text": "-107"
             },
             "total": {
               "point": 36.5,
               "point_text": "+36.5",
-              "over_price": -116,
-              "under_price": -103,
-              "over_price_text": "-116",
-              "under_price_text": "-103",
+              "over_price": -108,
+              "under_price": -111,
+              "over_price_text": "-108",
+              "under_price_text": "-111",
               "environment": "elevated run-scoring baseball environment"
             },
             "has_pricing": true,
             "url": "https://www.espn.com/nfl/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:44 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -964,15 +890,15 @@
           "id": "nfl-cincinnati-bengals-at-indianapolis-colts",
           "sport": "NFL",
           "title": "NFL Betting Market",
-          "headline": "NFL: Cincinnati Bengals priced as heavy favorite vs Indianapolis Colts (-377)",
-          "snapshot": "Cincinnati Bengals carries an implied win probability of approximately 79.0% based on the listed moneyline.",
+          "headline": "NFL: Cincinnati Bengals priced as heavy favorite vs Indianapolis Colts (-330)",
+          "snapshot": "Cincinnati Bengals carries an implied win probability of approximately 76.7% based on the listed moneyline.",
           "matchup": "Cincinnati Bengals at Indianapolis Colts",
           "start_time": "4:30 PM ET",
           "bookmaker": "DraftKings",
           "key_data": [
-            "Favorite: Cincinnati Bengals -377 (79.0% implied).",
-            "Spread: Cincinnati Bengals -7 (-112) / Indianapolis Colts +7 (-107).",
-            "Total: +53.5 (Over -109 / Under -110); elevated run-scoring baseball environment."
+            "Favorite: Cincinnati Bengals -330 (76.7% implied).",
+            "Spread: Cincinnati Bengals -7 (-109) / Indianapolis Colts +7 (-110).",
+            "Total: +53.5 (Over -114 / Under -105); elevated run-scoring baseball environment."
           ],
           "why_it_matters": [
             "The moneyline shows how strongly the market is leaning toward Cincinnati Bengals before lineup, injury and late-news adjustments.",
@@ -986,7 +912,7 @@
           ],
           "priority_score": 126,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-cincinnati-bengals-at-indianapolis-colts",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-cincinnati-bengals-at-indianapolis-colts",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "NFL",
@@ -996,36 +922,36 @@
             "start_time": "4:30 PM ET",
             "bookmaker": "DraftKings",
             "moneyline": {
-              "away_price": -377,
-              "home_price": 300,
-              "away_price_text": "-377",
-              "home_price_text": "+300",
-              "away_implied_probability": 0.790356394129979,
-              "home_implied_probability": 0.25
+              "away_price": -330,
+              "home_price": 266,
+              "away_price_text": "-330",
+              "home_price_text": "+266",
+              "away_implied_probability": 0.7674418604651163,
+              "home_implied_probability": 0.273224043715847
             },
             "spread": {
               "away_point": -7.0,
               "home_point": 7.0,
               "away_point_text": "-7",
               "home_point_text": "+7",
-              "away_price": -112,
-              "home_price": -107,
-              "away_price_text": "-112",
-              "home_price_text": "-107"
+              "away_price": -109,
+              "home_price": -110,
+              "away_price_text": "-109",
+              "home_price_text": "-110"
             },
             "total": {
               "point": 53.5,
               "point_text": "+53.5",
-              "over_price": -109,
-              "under_price": -110,
-              "over_price_text": "-109",
-              "under_price_text": "-110",
+              "over_price": -114,
+              "under_price": -105,
+              "over_price_text": "-114",
+              "under_price_text": "-105",
               "environment": "elevated run-scoring baseball environment"
             },
             "has_pricing": true,
             "url": "https://www.espn.com/nfl/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:44 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -1038,15 +964,15 @@
           "id": "nfl-washington-commanders-at-minnesota-vikings",
           "sport": "NFL",
           "title": "NFL Betting Market",
-          "headline": "NFL: Minnesota Vikings priced as heavy favorite vs Washington Commanders (-322)",
-          "snapshot": "Minnesota Vikings carries an implied win probability of approximately 76.3% based on the listed moneyline.",
+          "headline": "NFL: Minnesota Vikings priced as heavy favorite vs Washington Commanders (-314)",
+          "snapshot": "Minnesota Vikings carries an implied win probability of approximately 75.8% based on the listed moneyline.",
           "matchup": "Washington Commanders at Minnesota Vikings",
           "start_time": "8:00 PM ET",
           "bookmaker": "DraftKings",
           "key_data": [
-            "Favorite: Minnesota Vikings -322 (76.3% implied).",
-            "Spread: Washington Commanders +7 (-114) / Minnesota Vikings -7 (-105).",
-            "Total: +41.5 (Over -112 / Under -107); elevated run-scoring baseball environment."
+            "Favorite: Minnesota Vikings -314 (75.8% implied).",
+            "Spread: Washington Commanders +7 (-111) / Minnesota Vikings -7 (-108).",
+            "Total: +42.5 (Over -109 / Under -111); elevated run-scoring baseball environment."
           ],
           "why_it_matters": [
             "The moneyline shows how strongly the market is leaning toward Minnesota Vikings before lineup, injury and late-news adjustments.",
@@ -1060,7 +986,7 @@
           ],
           "priority_score": 126,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-washington-commanders-at-minnesota-vikings",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-washington-commanders-at-minnesota-vikings",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "NFL",
@@ -1070,26 +996,100 @@
             "start_time": "8:00 PM ET",
             "bookmaker": "DraftKings",
             "moneyline": {
-              "away_price": 261,
-              "home_price": -322,
-              "away_price_text": "+261",
-              "home_price_text": "-322",
-              "away_implied_probability": 0.2770083102493075,
-              "home_implied_probability": 0.7630331753554502
+              "away_price": 255,
+              "home_price": -314,
+              "away_price_text": "+255",
+              "home_price_text": "-314",
+              "away_implied_probability": 0.28169014084507044,
+              "home_implied_probability": 0.7584541062801933
             },
             "spread": {
               "away_point": 7.0,
               "home_point": -7.0,
               "away_point_text": "+7",
               "home_point_text": "-7",
-              "away_price": -114,
-              "home_price": -105,
-              "away_price_text": "-114",
-              "home_price_text": "-105"
+              "away_price": -111,
+              "home_price": -108,
+              "away_price_text": "-111",
+              "home_price_text": "-108"
             },
             "total": {
-              "point": 41.5,
-              "point_text": "+41.5",
+              "point": 42.5,
+              "point_text": "+42.5",
+              "over_price": -109,
+              "under_price": -111,
+              "over_price_text": "-109",
+              "under_price_text": "-111",
+              "environment": "elevated run-scoring baseball environment"
+            },
+            "has_pricing": true,
+            "url": "https://www.espn.com/nfl/scoreboard"
+          },
+          "updated_at": "2026-12-22 02:18:32 PM ET",
+          "verified_markets": [
+            "moneyline",
+            "spread",
+            "total"
+          ],
+          "source_url": "https://www.espn.com/nfl/scoreboard",
+          "source_name": "The Odds API v4"
+        },
+        {
+          "id": "nfl-green-bay-packers-at-chicago-bears",
+          "sport": "NFL",
+          "title": "NFL Betting Market",
+          "headline": "NFL: Chicago Bears priced as clear favorite vs Green Bay Packers (-187)",
+          "snapshot": "Chicago Bears carries an implied win probability of approximately 65.2% based on the listed moneyline.",
+          "matchup": "Green Bay Packers at Chicago Bears",
+          "start_time": "1:00 PM ET",
+          "bookmaker": "DraftKings",
+          "key_data": [
+            "Favorite: Chicago Bears -187 (65.2% implied).",
+            "Spread: Green Bay Packers +3.5 (-112) / Chicago Bears -3.5 (-107).",
+            "Total: +48.5 (Over -112 / Under -107); elevated run-scoring baseball environment."
+          ],
+          "why_it_matters": [
+            "The moneyline shows how strongly the market is leaning toward Chicago Bears before lineup, injury and late-news adjustments.",
+            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+          ],
+          "what_to_watch": [
+            "Line movement after injury, lineup, weather or starting-goalie news.",
+            "Whether the favorite price gets shorter or drifts back toward the underdog.",
+            "Whether the total moves enough to change the expected game environment."
+          ],
+          "priority_score": 120,
+          "story_type": "market_signal",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-green-bay-packers-at-chicago-bears",
+          "source_label": "The Odds API v4",
+          "market": {
+            "sport": "NFL",
+            "away_team": "Green Bay Packers",
+            "home_team": "Chicago Bears",
+            "matchup": "Green Bay Packers at Chicago Bears",
+            "start_time": "1:00 PM ET",
+            "bookmaker": "DraftKings",
+            "moneyline": {
+              "away_price": 157,
+              "home_price": -187,
+              "away_price_text": "+157",
+              "home_price_text": "-187",
+              "away_implied_probability": 0.38910505836575876,
+              "home_implied_probability": 0.6515679442508711
+            },
+            "spread": {
+              "away_point": 3.5,
+              "home_point": -3.5,
+              "away_point_text": "+3.5",
+              "home_point_text": "-3.5",
+              "away_price": -112,
+              "home_price": -107,
+              "away_price_text": "-112",
+              "home_price_text": "-107"
+            },
+            "total": {
+              "point": 48.5,
+              "point_text": "+48.5",
               "over_price": -112,
               "under_price": -107,
               "over_price_text": "-112",
@@ -1099,7 +1099,81 @@
             "has_pricing": true,
             "url": "https://www.espn.com/nfl/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:44 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
+          "verified_markets": [
+            "moneyline",
+            "spread",
+            "total"
+          ],
+          "source_url": "https://www.espn.com/nfl/scoreboard",
+          "source_name": "The Odds API v4"
+        },
+        {
+          "id": "nfl-los-angeles-rams-at-seattle-seahawks",
+          "sport": "NFL",
+          "title": "NFL Betting Market",
+          "headline": "NFL: Seattle Seahawks priced as clear favorite vs Los Angeles Rams (-192)",
+          "snapshot": "Seattle Seahawks carries an implied win probability of approximately 65.8% based on the listed moneyline.",
+          "matchup": "Los Angeles Rams at Seattle Seahawks",
+          "start_time": "8:15 PM ET",
+          "bookmaker": "DraftKings",
+          "key_data": [
+            "Favorite: Seattle Seahawks -192 (65.8% implied).",
+            "Spread: Los Angeles Rams +3.5 (-109) / Seattle Seahawks -3.5 (-110).",
+            "Total: +40.5 (Over -113 / Under -106); elevated run-scoring baseball environment."
+          ],
+          "why_it_matters": [
+            "The moneyline shows how strongly the market is leaning toward Seattle Seahawks before lineup, injury and late-news adjustments.",
+            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+          ],
+          "what_to_watch": [
+            "Line movement after injury, lineup, weather or starting-goalie news.",
+            "Whether the favorite price gets shorter or drifts back toward the underdog.",
+            "Whether the total moves enough to change the expected game environment."
+          ],
+          "priority_score": 120,
+          "story_type": "market_signal",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-los-angeles-rams-at-seattle-seahawks",
+          "source_label": "The Odds API v4",
+          "market": {
+            "sport": "NFL",
+            "away_team": "Los Angeles Rams",
+            "home_team": "Seattle Seahawks",
+            "matchup": "Los Angeles Rams at Seattle Seahawks",
+            "start_time": "8:15 PM ET",
+            "bookmaker": "DraftKings",
+            "moneyline": {
+              "away_price": 161,
+              "home_price": -192,
+              "away_price_text": "+161",
+              "home_price_text": "-192",
+              "away_implied_probability": 0.3831417624521073,
+              "home_implied_probability": 0.6575342465753424
+            },
+            "spread": {
+              "away_point": 3.5,
+              "home_point": -3.5,
+              "away_point_text": "+3.5",
+              "home_point_text": "-3.5",
+              "away_price": -109,
+              "home_price": -110,
+              "away_price_text": "-109",
+              "home_price_text": "-110"
+            },
+            "total": {
+              "point": 40.5,
+              "point_text": "+40.5",
+              "over_price": -113,
+              "under_price": -106,
+              "over_price_text": "-113",
+              "under_price_text": "-106",
+              "environment": "elevated run-scoring baseball environment"
+            },
+            "has_pricing": true,
+            "url": "https://www.espn.com/nfl/scoreboard"
+          },
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -1110,29 +1184,29 @@
         }
       ],
       "source_label": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-new-england-patriots-at-kansas-city-chiefs",
-      "updated_at": "2026-12-21T21:02:45.220775Z",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-houston-texans-at-philadelphia-eagles",
+      "updated_at": "2026-12-22T19:18:32.665504Z",
       "source_url": "https://www.espn.com/nfl/scoreboard",
       "source_name": "The Odds API v4"
     },
     "college_football": {
       "title": "College Football Betting Market",
-      "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-450)",
-      "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 81.8% based on the listed moneyline.",
+      "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-480)",
+      "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 82.8% based on the listed moneyline.",
       "cards": [
         {
           "id": "college-football-toledo-rockets-at-georgia-southern-eagles",
           "sport": "College Football",
           "title": "College Football Betting Market",
-          "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-450)",
-          "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 81.8% based on the listed moneyline.",
+          "headline": "College Football: Georgia Southern Eagles priced as heavy favorite vs Toledo Rockets (-480)",
+          "snapshot": "Georgia Southern Eagles carries an implied win probability of approximately 82.8% based on the listed moneyline.",
           "matchup": "Toledo Rockets at Georgia Southern Eagles",
           "start_time": "5:00 PM ET",
           "bookmaker": "FanDuel",
           "key_data": [
-            "Favorite: Georgia Southern Eagles -450 (81.8% implied).",
-            "Spread: Toledo Rockets +10.5 (-105) / Georgia Southern Eagles -10.5 (-115).",
-            "Total: +53.5 (Over -105 / Under -115); elevated run-scoring baseball environment."
+            "Favorite: Georgia Southern Eagles -480 (82.8% implied).",
+            "Spread: Toledo Rockets +10.5 (-104) / Georgia Southern Eagles -10.5 (-116).",
+            "Total: +50.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
           ],
           "why_it_matters": [
             "The moneyline shows how strongly the market is leaning toward Georgia Southern Eagles before lineup, injury and late-news adjustments.",
@@ -1146,7 +1220,7 @@
           ],
           "priority_score": 126,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-toledo-rockets-at-georgia-southern-eagles",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-toledo-rockets-at-georgia-southern-eagles",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "College Football",
@@ -1156,36 +1230,36 @@
             "start_time": "5:00 PM ET",
             "bookmaker": "FanDuel",
             "moneyline": {
-              "away_price": 340,
-              "home_price": -450,
-              "away_price_text": "+340",
-              "home_price_text": "-450",
-              "away_implied_probability": 0.22727272727272727,
-              "home_implied_probability": 0.8181818181818182
+              "away_price": 360,
+              "home_price": -480,
+              "away_price_text": "+360",
+              "home_price_text": "-480",
+              "away_implied_probability": 0.21739130434782608,
+              "home_implied_probability": 0.8275862068965517
             },
             "spread": {
               "away_point": 10.5,
               "home_point": -10.5,
               "away_point_text": "+10.5",
               "home_point_text": "-10.5",
-              "away_price": -105,
-              "home_price": -115,
-              "away_price_text": "-105",
-              "home_price_text": "-115"
+              "away_price": -104,
+              "home_price": -116,
+              "away_price_text": "-104",
+              "home_price_text": "-116"
             },
             "total": {
-              "point": 53.5,
-              "point_text": "+53.5",
-              "over_price": -105,
-              "under_price": -115,
-              "over_price_text": "-105",
-              "under_price_text": "-115",
+              "point": 50.5,
+              "point_text": "+50.5",
+              "over_price": -110,
+              "under_price": -110,
+              "over_price_text": "-110",
+              "under_price_text": "-110",
               "environment": "elevated run-scoring baseball environment"
             },
             "has_pricing": true,
             "url": "https://www.espn.com/college-football/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:44 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -1198,15 +1272,15 @@
           "id": "college-football-arizona-state-sun-devils-at-washington-huskies",
           "sport": "College Football",
           "title": "College Football Betting Market",
-          "headline": "College Football: Washington Huskies priced as heavy favorite vs Arizona State Sun Devils (-335)",
-          "snapshot": "Washington Huskies carries an implied win probability of approximately 77.0% based on the listed moneyline.",
+          "headline": "College Football: Washington Huskies priced as heavy favorite vs Arizona State Sun Devils (-365)",
+          "snapshot": "Washington Huskies carries an implied win probability of approximately 78.5% based on the listed moneyline.",
           "matchup": "Arizona State Sun Devils at Washington Huskies",
           "start_time": "8:30 PM ET",
           "bookmaker": "FanDuel",
           "key_data": [
-            "Favorite: Washington Huskies -335 (77.0% implied).",
-            "Spread: Arizona State Sun Devils +9.5 (-110) / Washington Huskies -9.5 (-110).",
-            "Total: +49.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
+            "Favorite: Washington Huskies -365 (78.5% implied).",
+            "Spread: Arizona State Sun Devils +9.5 (-105) / Washington Huskies -9.5 (-115).",
+            "Total: +47.5 (Over -105 / Under -115); elevated run-scoring baseball environment."
           ],
           "why_it_matters": [
             "The moneyline shows how strongly the market is leaning toward Washington Huskies before lineup, injury and late-news adjustments.",
@@ -1220,7 +1294,7 @@
           ],
           "priority_score": 126,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-arizona-state-sun-devils-at-washington-huskies",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-arizona-state-sun-devils-at-washington-huskies",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "College Football",
@@ -1230,36 +1304,36 @@
             "start_time": "8:30 PM ET",
             "bookmaker": "FanDuel",
             "moneyline": {
-              "away_price": 265,
-              "home_price": -335,
-              "away_price_text": "+265",
-              "home_price_text": "-335",
-              "away_implied_probability": 0.273972602739726,
-              "home_implied_probability": 0.7701149425287356
+              "away_price": 285,
+              "home_price": -365,
+              "away_price_text": "+285",
+              "home_price_text": "-365",
+              "away_implied_probability": 0.2597402597402597,
+              "home_implied_probability": 0.7849462365591398
             },
             "spread": {
               "away_point": 9.5,
               "home_point": -9.5,
               "away_point_text": "+9.5",
               "home_point_text": "-9.5",
-              "away_price": -110,
-              "home_price": -110,
-              "away_price_text": "-110",
-              "home_price_text": "-110"
+              "away_price": -105,
+              "home_price": -115,
+              "away_price_text": "-105",
+              "home_price_text": "-115"
             },
             "total": {
-              "point": 49.5,
-              "point_text": "+49.5",
-              "over_price": -110,
-              "under_price": -110,
-              "over_price_text": "-110",
-              "under_price_text": "-110",
+              "point": 47.5,
+              "point_text": "+47.5",
+              "over_price": -105,
+              "under_price": -115,
+              "over_price_text": "-105",
+              "under_price_text": "-115",
               "environment": "elevated run-scoring baseball environment"
             },
             "has_pricing": true,
             "url": "https://www.espn.com/college-football/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:44 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -1272,15 +1346,15 @@
           "id": "college-football-utsa-roadrunners-at-air-force-falcons",
           "sport": "College Football",
           "title": "College Football Betting Market",
-          "headline": "College Football: Air Force Falcons priced as heavy favorite vs UTSA Roadrunners (-335)",
-          "snapshot": "Air Force Falcons carries an implied win probability of approximately 77.0% based on the listed moneyline.",
+          "headline": "College Football: Air Force Falcons priced as heavy favorite vs UTSA Roadrunners (-365)",
+          "snapshot": "Air Force Falcons carries an implied win probability of approximately 78.5% based on the listed moneyline.",
           "matchup": "UTSA Roadrunners at Air Force Falcons",
           "start_time": "5:30 PM ET",
           "bookmaker": "FanDuel",
           "key_data": [
-            "Favorite: Air Force Falcons -335 (77.0% implied).",
-            "Spread: UTSA Roadrunners +9.5 (-105) / Air Force Falcons -9.5 (-115).",
-            "Total: +54.5 (Over -112 / Under -108); elevated run-scoring baseball environment."
+            "Favorite: Air Force Falcons -365 (78.5% implied).",
+            "Spread: UTSA Roadrunners +9.5 (+100) / Air Force Falcons -9.5 (-120).",
+            "Total: +54.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
           ],
           "why_it_matters": [
             "The moneyline shows how strongly the market is leaning toward Air Force Falcons before lineup, injury and late-news adjustments.",
@@ -1294,7 +1368,7 @@
           ],
           "priority_score": 126,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-utsa-roadrunners-at-air-force-falcons",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-utsa-roadrunners-at-air-force-falcons",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "College Football",
@@ -1304,36 +1378,184 @@
             "start_time": "5:30 PM ET",
             "bookmaker": "FanDuel",
             "moneyline": {
-              "away_price": 265,
-              "home_price": -335,
-              "away_price_text": "+265",
-              "home_price_text": "-335",
-              "away_implied_probability": 0.273972602739726,
-              "home_implied_probability": 0.7701149425287356
+              "away_price": 285,
+              "home_price": -365,
+              "away_price_text": "+285",
+              "home_price_text": "-365",
+              "away_implied_probability": 0.2597402597402597,
+              "home_implied_probability": 0.7849462365591398
             },
             "spread": {
               "away_point": 9.5,
               "home_point": -9.5,
               "away_point_text": "+9.5",
               "home_point_text": "-9.5",
-              "away_price": -105,
-              "home_price": -115,
-              "away_price_text": "-105",
-              "home_price_text": "-115"
+              "away_price": 100,
+              "home_price": -120,
+              "away_price_text": "+100",
+              "home_price_text": "-120"
             },
             "total": {
               "point": 54.5,
               "point_text": "+54.5",
-              "over_price": -112,
-              "under_price": -108,
-              "over_price_text": "-112",
-              "under_price_text": "-108",
+              "over_price": -110,
+              "under_price": -110,
+              "over_price_text": "-110",
+              "under_price_text": "-110",
               "environment": "elevated run-scoring baseball environment"
             },
             "has_pricing": true,
             "url": "https://www.espn.com/college-football/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:44 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
+          "verified_markets": [
+            "moneyline",
+            "spread",
+            "total"
+          ],
+          "source_url": "https://www.espn.com/college-football/scoreboard",
+          "source_name": "The Odds API v4"
+        },
+        {
+          "id": "college-football-delaware-blue-hens-at-miami-oh-redhawks",
+          "sport": "College Football",
+          "title": "College Football Betting Market",
+          "headline": "College Football: Delaware Blue Hens priced as clear favorite vs Miami (OH) RedHawks (-188)",
+          "snapshot": "Delaware Blue Hens carries an implied win probability of approximately 65.3% based on the listed moneyline.",
+          "matchup": "Delaware Blue Hens at Miami (OH) RedHawks",
+          "start_time": "1:33 PM ET",
+          "bookmaker": "FanDuel",
+          "key_data": [
+            "Favorite: Delaware Blue Hens -188 (65.3% implied).",
+            "Spread: Delaware Blue Hens -3.5 (-114) / Miami (OH) RedHawks +3.5 (-114).",
+            "Total: +41.5 (Over +100 / Under -132); elevated run-scoring baseball environment."
+          ],
+          "why_it_matters": [
+            "The moneyline shows how strongly the market is leaning toward Delaware Blue Hens before lineup, injury and late-news adjustments.",
+            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+          ],
+          "what_to_watch": [
+            "Line movement after injury, lineup, weather or starting-goalie news.",
+            "Whether the favorite price gets shorter or drifts back toward the underdog.",
+            "Whether the total moves enough to change the expected game environment."
+          ],
+          "priority_score": 120,
+          "story_type": "market_signal",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-delaware-blue-hens-at-miami-oh-redhawks",
+          "source_label": "The Odds API v4",
+          "market": {
+            "sport": "College Football",
+            "away_team": "Delaware Blue Hens",
+            "home_team": "Miami (OH) RedHawks",
+            "matchup": "Delaware Blue Hens at Miami (OH) RedHawks",
+            "start_time": "1:33 PM ET",
+            "bookmaker": "FanDuel",
+            "moneyline": {
+              "away_price": -188,
+              "home_price": 146,
+              "away_price_text": "-188",
+              "home_price_text": "+146",
+              "away_implied_probability": 0.6527777777777778,
+              "home_implied_probability": 0.4065040650406504
+            },
+            "spread": {
+              "away_point": -3.5,
+              "home_point": 3.5,
+              "away_point_text": "-3.5",
+              "home_point_text": "+3.5",
+              "away_price": -114,
+              "home_price": -114,
+              "away_price_text": "-114",
+              "home_price_text": "-114"
+            },
+            "total": {
+              "point": 41.5,
+              "point_text": "+41.5",
+              "over_price": 100,
+              "under_price": -132,
+              "over_price_text": "+100",
+              "under_price_text": "-132",
+              "environment": "elevated run-scoring baseball environment"
+            },
+            "has_pricing": true,
+            "url": "https://www.espn.com/college-football/scoreboard"
+          },
+          "updated_at": "2026-12-22 02:18:32 PM ET",
+          "verified_markets": [
+            "moneyline",
+            "spread",
+            "total"
+          ],
+          "source_url": "https://www.espn.com/college-football/scoreboard",
+          "source_name": "The Odds API v4"
+        },
+        {
+          "id": "college-football-liberty-flames-at-new-mexico-lobos",
+          "sport": "College Football",
+          "title": "College Football Betting Market",
+          "headline": "College Football: Liberty Flames priced as clear favorite vs New Mexico Lobos (-178)",
+          "snapshot": "Liberty Flames carries an implied win probability of approximately 64.0% based on the listed moneyline.",
+          "matchup": "Liberty Flames at New Mexico Lobos",
+          "start_time": "9:00 PM ET",
+          "bookmaker": "FanDuel",
+          "key_data": [
+            "Favorite: Liberty Flames -178 (64.0% implied).",
+            "Spread: Liberty Flames -3.5 (-110) / New Mexico Lobos +3.5 (-110).",
+            "Total: +44.5 (Over -104 / Under -116); elevated run-scoring baseball environment."
+          ],
+          "why_it_matters": [
+            "The moneyline shows how strongly the market is leaning toward Liberty Flames before lineup, injury and late-news adjustments.",
+            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+          ],
+          "what_to_watch": [
+            "Line movement after injury, lineup, weather or starting-goalie news.",
+            "Whether the favorite price gets shorter or drifts back toward the underdog.",
+            "Whether the total moves enough to change the expected game environment."
+          ],
+          "priority_score": 113,
+          "story_type": "market_signal",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-liberty-flames-at-new-mexico-lobos",
+          "source_label": "The Odds API v4",
+          "market": {
+            "sport": "College Football",
+            "away_team": "Liberty Flames",
+            "home_team": "New Mexico Lobos",
+            "matchup": "Liberty Flames at New Mexico Lobos",
+            "start_time": "9:00 PM ET",
+            "bookmaker": "FanDuel",
+            "moneyline": {
+              "away_price": -178,
+              "home_price": 146,
+              "away_price_text": "-178",
+              "home_price_text": "+146",
+              "away_implied_probability": 0.6402877697841727,
+              "home_implied_probability": 0.4065040650406504
+            },
+            "spread": {
+              "away_point": -3.5,
+              "home_point": 3.5,
+              "away_point_text": "-3.5",
+              "home_point_text": "+3.5",
+              "away_price": -110,
+              "home_price": -110,
+              "away_price_text": "-110",
+              "home_price_text": "-110"
+            },
+            "total": {
+              "point": 44.5,
+              "point_text": "+44.5",
+              "over_price": -104,
+              "under_price": -116,
+              "over_price_text": "-104",
+              "under_price_text": "-116",
+              "environment": "elevated run-scoring baseball environment"
+            },
+            "has_pricing": true,
+            "url": "https://www.espn.com/college-football/scoreboard"
+          },
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -1344,32 +1566,32 @@
         }
       ],
       "source_label": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-toledo-rockets-at-georgia-southern-eagles",
-      "updated_at": "2026-12-21T21:02:45.220775Z",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-toledo-rockets-at-georgia-southern-eagles",
+      "updated_at": "2026-12-22T19:18:32.665504Z",
       "source_url": "https://www.espn.com/college-football/scoreboard",
       "source_name": "The Odds API v4"
     },
     "nba": {
       "title": "NBA Betting Market",
-      "headline": "NBA: Orlando Magic priced as heavy favorite vs Sacramento Kings (-480)",
-      "snapshot": "Orlando Magic carries an implied win probability of approximately 82.8% based on the listed moneyline.",
+      "headline": "NBA: Los Angeles Lakers priced as heavy favorite vs Philadelphia 76ers (-290)",
+      "snapshot": "Los Angeles Lakers carries an implied win probability of approximately 74.4% based on the listed moneyline.",
       "cards": [
         {
-          "id": "nba-sacramento-kings-at-orlando-magic",
+          "id": "nba-philadelphia-76ers-at-los-angeles-lakers",
           "sport": "NBA",
           "title": "NBA Betting Market",
-          "headline": "NBA: Orlando Magic priced as heavy favorite vs Sacramento Kings (-480)",
-          "snapshot": "Orlando Magic carries an implied win probability of approximately 82.8% based on the listed moneyline.",
-          "matchup": "Sacramento Kings at Orlando Magic",
-          "start_time": "7:10 PM ET",
+          "headline": "NBA: Los Angeles Lakers priced as heavy favorite vs Philadelphia 76ers (-290)",
+          "snapshot": "Los Angeles Lakers carries an implied win probability of approximately 74.4% based on the listed moneyline.",
+          "matchup": "Philadelphia 76ers at Los Angeles Lakers",
+          "start_time": "5:00 PM ET",
           "bookmaker": "FanDuel",
           "key_data": [
-            "Favorite: Orlando Magic -480 (82.8% implied).",
-            "Spread: Sacramento Kings +11.5 (-106) / Orlando Magic -11.5 (-114).",
-            "Total: +216.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
+            "Favorite: Los Angeles Lakers -290 (74.4% implied).",
+            "Spread: Philadelphia 76ers +7.5 (-108) / Los Angeles Lakers -7.5 (-112).",
+            "Total: +227.5 (Over -110 / Under -110); high-scoring basketball environment."
           ],
           "why_it_matters": [
-            "The moneyline shows how strongly the market is leaning toward Orlando Magic before lineup, injury and late-news adjustments.",
+            "The moneyline shows how strongly the market is leaning toward Los Angeles Lakers before lineup, injury and late-news adjustments.",
             "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
             "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
           ],
@@ -1380,184 +1602,36 @@
           ],
           "priority_score": 126,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-sacramento-kings-at-orlando-magic",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-philadelphia-76ers-at-los-angeles-lakers",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "NBA",
-            "away_team": "Sacramento Kings",
-            "home_team": "Orlando Magic",
-            "matchup": "Sacramento Kings at Orlando Magic",
-            "start_time": "7:10 PM ET",
+            "away_team": "Philadelphia 76ers",
+            "home_team": "Los Angeles Lakers",
+            "matchup": "Philadelphia 76ers at Los Angeles Lakers",
+            "start_time": "5:00 PM ET",
             "bookmaker": "FanDuel",
             "moneyline": {
-              "away_price": 370,
-              "home_price": -480,
-              "away_price_text": "+370",
-              "home_price_text": "-480",
-              "away_implied_probability": 0.2127659574468085,
-              "home_implied_probability": 0.8275862068965517
-            },
-            "spread": {
-              "away_point": 11.5,
-              "home_point": -11.5,
-              "away_point_text": "+11.5",
-              "home_point_text": "-11.5",
-              "away_price": -106,
-              "home_price": -114,
-              "away_price_text": "-106",
-              "home_price_text": "-114"
-            },
-            "total": {
-              "point": 216.5,
-              "point_text": "+216.5",
-              "over_price": -114,
-              "under_price": -106,
-              "over_price_text": "-114",
-              "under_price_text": "-106",
-              "environment": "elevated run-scoring baseball environment"
-            },
-            "has_pricing": true,
-            "url": "https://www.espn.com/nba/scoreboard"
-          },
-          "updated_at": "2026-12-21 04:02:45 PM ET",
-          "verified_markets": [
-            "moneyline",
-            "spread",
-            "total"
-          ],
-          "source_url": "https://www.espn.com/nba/scoreboard",
-          "source_name": "The Odds API v4"
-        },
-        {
-          "id": "nba-portland-trail-blazers-at-brooklyn-nets",
-          "sport": "NBA",
-          "title": "NBA Betting Market",
-          "headline": "NBA: Portland Trail Blazers priced as heavy favorite vs Brooklyn Nets (-350)",
-          "snapshot": "Portland Trail Blazers carries an implied win probability of approximately 77.8% based on the listed moneyline.",
-          "matchup": "Portland Trail Blazers at Brooklyn Nets",
-          "start_time": "7:40 PM ET",
-          "bookmaker": "FanDuel",
-          "key_data": [
-            "Favorite: Portland Trail Blazers -350 (77.8% implied).",
-            "Spread: Portland Trail Blazers -9.5 (-105) / Brooklyn Nets +9.5 (-115).",
-            "Total: +219.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
-          ],
-          "why_it_matters": [
-            "The moneyline shows how strongly the market is leaning toward Portland Trail Blazers before lineup, injury and late-news adjustments.",
-            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-          ],
-          "what_to_watch": [
-            "Line movement after injury, lineup, weather or starting-goalie news.",
-            "Whether the favorite price gets shorter or drifts back toward the underdog.",
-            "Whether the total moves enough to change the expected game environment."
-          ],
-          "priority_score": 126,
-          "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-portland-trail-blazers-at-brooklyn-nets",
-          "source_label": "The Odds API v4",
-          "market": {
-            "sport": "NBA",
-            "away_team": "Portland Trail Blazers",
-            "home_team": "Brooklyn Nets",
-            "matchup": "Portland Trail Blazers at Brooklyn Nets",
-            "start_time": "7:40 PM ET",
-            "bookmaker": "FanDuel",
-            "moneyline": {
-              "away_price": -350,
-              "home_price": 280,
-              "away_price_text": "-350",
-              "home_price_text": "+280",
-              "away_implied_probability": 0.7777777777777778,
-              "home_implied_probability": 0.2631578947368421
-            },
-            "spread": {
-              "away_point": -9.5,
-              "home_point": 9.5,
-              "away_point_text": "-9.5",
-              "home_point_text": "+9.5",
-              "away_price": -105,
-              "home_price": -115,
-              "away_price_text": "-105",
-              "home_price_text": "-115"
-            },
-            "total": {
-              "point": 219.5,
-              "point_text": "+219.5",
-              "over_price": -114,
-              "under_price": -106,
-              "over_price_text": "-114",
-              "under_price_text": "-106",
-              "environment": "elevated run-scoring baseball environment"
-            },
-            "has_pricing": true,
-            "url": "https://www.espn.com/nba/scoreboard"
-          },
-          "updated_at": "2026-12-21 04:02:45 PM ET",
-          "verified_markets": [
-            "moneyline",
-            "spread",
-            "total"
-          ],
-          "source_url": "https://www.espn.com/nba/scoreboard",
-          "source_name": "The Odds API v4"
-        },
-        {
-          "id": "nba-chicago-bulls-at-miami-heat",
-          "sport": "NBA",
-          "title": "NBA Betting Market",
-          "headline": "NBA: Miami Heat priced as heavy favorite vs Chicago Bulls (-270)",
-          "snapshot": "Miami Heat carries an implied win probability of approximately 73.0% based on the listed moneyline.",
-          "matchup": "Chicago Bulls at Miami Heat",
-          "start_time": "7:40 PM ET",
-          "bookmaker": "FanDuel",
-          "key_data": [
-            "Favorite: Miami Heat -270 (73.0% implied).",
-            "Spread: Chicago Bulls +7.5 (-110) / Miami Heat -7.5 (-110).",
-            "Total: +235.5 (Over -110 / Under -110); high-scoring basketball environment."
-          ],
-          "why_it_matters": [
-            "The moneyline shows how strongly the market is leaning toward Miami Heat before lineup, injury and late-news adjustments.",
-            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-          ],
-          "what_to_watch": [
-            "Line movement after injury, lineup, weather or starting-goalie news.",
-            "Whether the favorite price gets shorter or drifts back toward the underdog.",
-            "Whether the total moves enough to change the expected game environment."
-          ],
-          "priority_score": 126,
-          "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-chicago-bulls-at-miami-heat",
-          "source_label": "The Odds API v4",
-          "market": {
-            "sport": "NBA",
-            "away_team": "Chicago Bulls",
-            "home_team": "Miami Heat",
-            "matchup": "Chicago Bulls at Miami Heat",
-            "start_time": "7:40 PM ET",
-            "bookmaker": "FanDuel",
-            "moneyline": {
-              "away_price": 220,
-              "home_price": -270,
-              "away_price_text": "+220",
-              "home_price_text": "-270",
-              "away_implied_probability": 0.3125,
-              "home_implied_probability": 0.7297297297297297
+              "away_price": 235,
+              "home_price": -290,
+              "away_price_text": "+235",
+              "home_price_text": "-290",
+              "away_implied_probability": 0.29850746268656714,
+              "home_implied_probability": 0.7435897435897436
             },
             "spread": {
               "away_point": 7.5,
               "home_point": -7.5,
               "away_point_text": "+7.5",
               "home_point_text": "-7.5",
-              "away_price": -110,
-              "home_price": -110,
-              "away_price_text": "-110",
-              "home_price_text": "-110"
+              "away_price": -108,
+              "home_price": -112,
+              "away_price_text": "-108",
+              "home_price_text": "-112"
             },
             "total": {
-              "point": 235.5,
-              "point_text": "+235.5",
+              "point": 227.5,
+              "point_text": "+227.5",
               "over_price": -110,
               "under_price": -110,
               "over_price_text": "-110",
@@ -1567,7 +1641,7 @@
             "has_pricing": true,
             "url": "https://www.espn.com/nba/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:45 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -1577,21 +1651,21 @@
           "source_name": "The Odds API v4"
         },
         {
-          "id": "nba-milwaukee-bucks-at-san-antonio-spurs",
+          "id": "nba-miami-heat-at-boston-celtics",
           "sport": "NBA",
           "title": "NBA Betting Market",
-          "headline": "NBA: San Antonio Spurs priced as heavy favorite vs Milwaukee Bucks (-550)",
-          "snapshot": "San Antonio Spurs carries an implied win probability of approximately 84.6% based on the listed moneyline.",
-          "matchup": "Milwaukee Bucks at San Antonio Spurs",
-          "start_time": "8:10 PM ET",
+          "headline": "NBA: Boston Celtics priced as heavy favorite vs Miami Heat (-220)",
+          "snapshot": "Boston Celtics carries an implied win probability of approximately 68.8% based on the listed moneyline.",
+          "matchup": "Miami Heat at Boston Celtics",
+          "start_time": "2:30 PM ET",
           "bookmaker": "FanDuel",
           "key_data": [
-            "Favorite: San Antonio Spurs -550 (84.6% implied).",
-            "Spread: Milwaukee Bucks +10.5 (-105) / San Antonio Spurs -10.5 (-115).",
-            "Total: +223.5 (Over -114 / Under -106); elevated run-scoring baseball environment."
+            "Favorite: Boston Celtics -220 (68.8% implied).",
+            "Spread: Miami Heat +6.5 (-110) / Boston Celtics -6.5 (-110).",
+            "Total: +227.5 (Over -110 / Under -110); high-scoring basketball environment."
           ],
           "why_it_matters": [
-            "The moneyline shows how strongly the market is leaning toward San Antonio Spurs before lineup, injury and late-news adjustments.",
+            "The moneyline shows how strongly the market is leaning toward Boston Celtics before lineup, injury and late-news adjustments.",
             "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
             "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
           ],
@@ -1600,122 +1674,48 @@
             "Whether the favorite price gets shorter or drifts back toward the underdog.",
             "Whether the total moves enough to change the expected game environment."
           ],
-          "priority_score": 126,
+          "priority_score": 120,
           "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-milwaukee-bucks-at-san-antonio-spurs",
+          "url": "https://www.globalbettingreport.com/editorial/2026-12-22-miami-heat-at-boston-celtics",
           "source_label": "The Odds API v4",
           "market": {
             "sport": "NBA",
-            "away_team": "Milwaukee Bucks",
-            "home_team": "San Antonio Spurs",
-            "matchup": "Milwaukee Bucks at San Antonio Spurs",
-            "start_time": "8:10 PM ET",
+            "away_team": "Miami Heat",
+            "home_team": "Boston Celtics",
+            "matchup": "Miami Heat at Boston Celtics",
+            "start_time": "2:30 PM ET",
             "bookmaker": "FanDuel",
             "moneyline": {
-              "away_price": 410,
-              "home_price": -550,
-              "away_price_text": "+410",
-              "home_price_text": "-550",
-              "away_implied_probability": 0.19607843137254902,
-              "home_implied_probability": 0.8461538461538461
+              "away_price": 184,
+              "home_price": -220,
+              "away_price_text": "+184",
+              "home_price_text": "-220",
+              "away_implied_probability": 0.352112676056338,
+              "home_implied_probability": 0.6875
             },
             "spread": {
-              "away_point": 10.5,
-              "home_point": -10.5,
-              "away_point_text": "+10.5",
-              "home_point_text": "-10.5",
-              "away_price": -105,
-              "home_price": -115,
-              "away_price_text": "-105",
-              "home_price_text": "-115"
+              "away_point": 6.5,
+              "home_point": -6.5,
+              "away_point_text": "+6.5",
+              "home_point_text": "-6.5",
+              "away_price": -110,
+              "home_price": -110,
+              "away_price_text": "-110",
+              "home_price_text": "-110"
             },
             "total": {
-              "point": 223.5,
-              "point_text": "+223.5",
-              "over_price": -114,
-              "under_price": -106,
-              "over_price_text": "-114",
-              "under_price_text": "-106",
-              "environment": "elevated run-scoring baseball environment"
+              "point": 227.5,
+              "point_text": "+227.5",
+              "over_price": -110,
+              "under_price": -110,
+              "over_price_text": "-110",
+              "under_price_text": "-110",
+              "environment": "high-scoring basketball environment"
             },
             "has_pricing": true,
             "url": "https://www.espn.com/nba/scoreboard"
           },
-          "updated_at": "2026-12-21 04:02:45 PM ET",
-          "verified_markets": [
-            "moneyline",
-            "spread",
-            "total"
-          ],
-          "source_url": "https://www.espn.com/nba/scoreboard",
-          "source_name": "The Odds API v4"
-        },
-        {
-          "id": "nba-phoenix-suns-at-minnesota-timberwolves",
-          "sport": "NBA",
-          "title": "NBA Betting Market",
-          "headline": "NBA: Minnesota Timberwolves priced as heavy favorite vs Phoenix Suns (-330)",
-          "snapshot": "Minnesota Timberwolves carries an implied win probability of approximately 76.7% based on the listed moneyline.",
-          "matchup": "Phoenix Suns at Minnesota Timberwolves",
-          "start_time": "8:10 PM ET",
-          "bookmaker": "FanDuel",
-          "key_data": [
-            "Favorite: Minnesota Timberwolves -330 (76.7% implied).",
-            "Spread: Phoenix Suns +8.5 (-108) / Minnesota Timberwolves -8.5 (-112).",
-            "Total: +220.5 (Over -112 / Under -108); elevated run-scoring baseball environment."
-          ],
-          "why_it_matters": [
-            "The moneyline shows how strongly the market is leaning toward Minnesota Timberwolves before lineup, injury and late-news adjustments.",
-            "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
-            "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
-          ],
-          "what_to_watch": [
-            "Line movement after injury, lineup, weather or starting-goalie news.",
-            "Whether the favorite price gets shorter or drifts back toward the underdog.",
-            "Whether the total moves enough to change the expected game environment."
-          ],
-          "priority_score": 126,
-          "story_type": "market_signal",
-          "url": "https://www.globalbettingreport.com/editorial/2026-12-21-phoenix-suns-at-minnesota-timberwolves",
-          "source_label": "The Odds API v4",
-          "market": {
-            "sport": "NBA",
-            "away_team": "Phoenix Suns",
-            "home_team": "Minnesota Timberwolves",
-            "matchup": "Phoenix Suns at Minnesota Timberwolves",
-            "start_time": "8:10 PM ET",
-            "bookmaker": "FanDuel",
-            "moneyline": {
-              "away_price": 265,
-              "home_price": -330,
-              "away_price_text": "+265",
-              "home_price_text": "-330",
-              "away_implied_probability": 0.273972602739726,
-              "home_implied_probability": 0.7674418604651163
-            },
-            "spread": {
-              "away_point": 8.5,
-              "home_point": -8.5,
-              "away_point_text": "+8.5",
-              "home_point_text": "-8.5",
-              "away_price": -108,
-              "home_price": -112,
-              "away_price_text": "-108",
-              "home_price_text": "-112"
-            },
-            "total": {
-              "point": 220.5,
-              "point_text": "+220.5",
-              "over_price": -112,
-              "under_price": -108,
-              "over_price_text": "-112",
-              "under_price_text": "-108",
-              "environment": "elevated run-scoring baseball environment"
-            },
-            "has_pricing": true,
-            "url": "https://www.espn.com/nba/scoreboard"
-          },
-          "updated_at": "2026-12-21 04:02:45 PM ET",
+          "updated_at": "2026-12-22 02:18:32 PM ET",
           "verified_markets": [
             "moneyline",
             "spread",
@@ -1726,21 +1726,21 @@
         }
       ],
       "source_label": "The Odds API v4",
-      "url": "https://www.globalbettingreport.com/editorial/2026-12-21-sacramento-kings-at-orlando-magic",
-      "updated_at": "2026-12-21T21:02:45.220775Z",
+      "url": "https://www.globalbettingreport.com/editorial/2026-12-22-philadelphia-76ers-at-los-angeles-lakers",
+      "updated_at": "2026-12-22T19:18:32.665504Z",
       "source_url": "https://www.espn.com/nba/scoreboard",
       "source_name": "The Odds API v4"
     }
   },
   "disclaimer": "This report is an automated betting-market summary intended to support, not replace, human sports journalism. It is not betting advice.",
   "site_name": "Global Betting Report",
-  "generated_utc": "2026-12-21T21:02:45.220775Z",
-  "verified_at": "2026-12-21T21:02:45.220775Z",
+  "generated_utc": "2026-12-22T19:18:32.665504Z",
+  "verified_at": "2026-12-22T19:18:32.665504Z",
   "source_mode": "the_odds_api_v4_daily",
   "verification": {
     "status": "verified",
     "provider": "The Odds API v4",
-    "verified_at": "2026-12-21T21:02:45.220775Z",
+    "verified_at": "2026-12-22T19:18:32.665504Z",
     "sports": [
       "NFL",
       "College Football",
@@ -1755,7 +1755,7 @@
     ],
     "region": "us",
     "total_verified_events": 12,
-    "credits_before_run": 260,
+    "credits_before_run": 248,
     "estimated_credits_used": 9
   }
 }
