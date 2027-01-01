@@ -1,8 +1,332 @@
 {
   "site": "Global Betting Report",
-  "generatedAt": "2026-12-31T19:49:24.627973Z",
-  "storyCount": 1005,
+  "generatedAt": "2027-01-01T19:50:51.044040Z",
+  "storyCount": 1017,
   "stories": [
+    {
+      "slug": "2027-01-01-washington-commanders-at-jacksonville-jaguars",
+      "title": "NFL: Jacksonville Jaguars priced as heavy favorite vs Washington Commanders (-313)",
+      "label": "NFL",
+      "summary": "Jacksonville Jaguars carries an implied win probability of approximately 75.8% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Washington Commanders at Jacksonville Jaguars",
+      "market": [
+        "Favorite: Jacksonville Jaguars -313 (75.8% implied).",
+        "Spread: Washington Commanders +6.5 (-109) / Jacksonville Jaguars -6.5 (-110).",
+        "Total: +43.5 (Over -107 / Under -112); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Jacksonville Jaguars before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-seattle-seahawks-at-carolina-panthers",
+      "title": "NFL: Seattle Seahawks priced as clear favorite vs Carolina Panthers (-199)",
+      "label": "NFL",
+      "summary": "Seattle Seahawks carries an implied win probability of approximately 66.6% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Seattle Seahawks at Carolina Panthers",
+      "market": [
+        "Favorite: Seattle Seahawks -199 (66.6% implied).",
+        "Spread: Seattle Seahawks -3.5 (-111) / Carolina Panthers +3.5 (-108).",
+        "Total: +45.5 (Over -109 / Under -110); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Seattle Seahawks before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-san-antonio-spurs-at-washington-wizards",
+      "title": "NBA: San Antonio Spurs priced as heavy favorite vs Washington Wizards (-590)",
+      "label": "NBA",
+      "summary": "San Antonio Spurs carries an implied win probability of approximately 85.5% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "San Antonio Spurs at Washington Wizards",
+      "market": [
+        "Favorite: San Antonio Spurs -590 (85.5% implied).",
+        "Spread: San Antonio Spurs -11.5 (-118) / Washington Wizards +11.5 (-104).",
+        "Total: +217.5 (Over -105 / Under -115); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward San Antonio Spurs before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-philadelphia-76ers-at-milwaukee-bucks",
+      "title": "NBA: Philadelphia 76ers priced as heavy favorite vs Milwaukee Bucks (-590)",
+      "label": "NBA",
+      "summary": "Philadelphia 76ers carries an implied win probability of approximately 85.5% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Philadelphia 76ers at Milwaukee Bucks",
+      "market": [
+        "Favorite: Philadelphia 76ers -590 (85.5% implied).",
+        "Spread: Philadelphia 76ers -12.5 (-104) / Milwaukee Bucks +12.5 (-118).",
+        "Total: +229.5 (Over -114 / Under -106); high-scoring basketball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Philadelphia 76ers before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-ohio-bobcats-at-north-dakota-state-bison",
+      "title": "College Football: North Dakota State Bison priced as heavy favorite vs Ohio Bobcats (-400)",
+      "label": "College Football",
+      "summary": "North Dakota State Bison carries an implied win probability of approximately 80.0% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Ohio Bobcats at North Dakota State Bison",
+      "market": [
+        "Favorite: North Dakota State Bison -400 (80.0% implied).",
+        "Spread: Ohio Bobcats +10.5 (-120) / North Dakota State Bison -10.5 (+100).",
+        "Total: +43.5 (Over -112 / Under -108); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward North Dakota State Bison before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-memphis-tigers-at-louisiana-tech-bulldogs",
+      "title": "College Football: Memphis Tigers priced as heavy favorite vs Louisiana Tech Bulldogs (-490)",
+      "label": "College Football",
+      "summary": "Memphis Tigers carries an implied win probability of approximately 83.1% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Memphis Tigers at Louisiana Tech Bulldogs",
+      "market": [
+        "Favorite: Memphis Tigers -490 (83.1% implied).",
+        "Spread: Memphis Tigers -11.5 (-115) / Louisiana Tech Bulldogs +11.5 (-105).",
+        "Total: +54.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Memphis Tigers before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-los-angeles-clippers-at-toronto-raptors",
+      "title": "NBA: Toronto Raptors priced as heavy favorite vs Los Angeles Clippers (-400)",
+      "label": "NBA",
+      "summary": "Toronto Raptors carries an implied win probability of approximately 80.0% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Los Angeles Clippers at Toronto Raptors",
+      "market": [
+        "Favorite: Toronto Raptors -400 (80.0% implied).",
+        "Spread: Los Angeles Clippers +9.5 (-105) / Toronto Raptors -9.5 (-115).",
+        "Total: +218.5 (Over -112 / Under -108); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Toronto Raptors before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-kansas-city-chiefs-at-los-angeles-chargers",
+      "title": "NFL: Kansas City Chiefs priced as heavy favorite vs Los Angeles Chargers (-400)",
+      "label": "NFL",
+      "summary": "Kansas City Chiefs carries an implied win probability of approximately 80.0% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Kansas City Chiefs at Los Angeles Chargers",
+      "market": [
+        "Favorite: Kansas City Chiefs -400 (80.0% implied).",
+        "Spread: Kansas City Chiefs -7.5 (-103) / Los Angeles Chargers +7.5 (-117).",
+        "Total: +44.5 (Over -102 / Under -118); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Kansas City Chiefs before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-dallas-mavericks-at-houston-rockets",
+      "title": "NBA: Houston Rockets priced as heavy favorite vs Dallas Mavericks (-750)",
+      "label": "NBA",
+      "summary": "Houston Rockets carries an implied win probability of approximately 88.2% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Dallas Mavericks at Houston Rockets",
+      "market": [
+        "Favorite: Houston Rockets -750 (88.2% implied).",
+        "Spread: Dallas Mavericks +13.5 (-114) / Houston Rockets -13.5 (-106).",
+        "Total: +219.5 (Over -110 / Under -110); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Houston Rockets before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-byu-cougars-at-georgia-bulldogs",
+      "title": "College Football: Georgia Bulldogs priced as heavy favorite vs BYU Cougars (-1000)",
+      "label": "College Football",
+      "summary": "Georgia Bulldogs carries an implied win probability of approximately 90.9% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "BYU Cougars at Georgia Bulldogs",
+      "market": [
+        "Favorite: Georgia Bulldogs -1000 (90.9% implied).",
+        "Spread: BYU Cougars +18.5 (-112) / Georgia Bulldogs -18.5 (-108).",
+        "Total: +49.5 (Over -108 / Under -112); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Georgia Bulldogs before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-buffalo-bills-at-miami-dolphins",
+      "title": "NFL: Buffalo Bills priced as heavy favorite vs Miami Dolphins (-1780)",
+      "label": "NFL",
+      "summary": "Buffalo Bills carries an implied win probability of approximately 94.7% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Buffalo Bills at Miami Dolphins",
+      "market": [
+        "Favorite: Buffalo Bills -1780 (94.7% implied).",
+        "Spread: Buffalo Bills -16.5 (-105) / Miami Dolphins +16.5 (-114).",
+        "Total: +44.5 (Over -105 / Under -114); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Buffalo Bills before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
+    {
+      "slug": "2027-01-01-boston-celtics-at-utah-jazz",
+      "title": "NBA: Boston Celtics priced as heavy favorite vs Utah Jazz (-300)",
+      "label": "NBA",
+      "summary": "Boston Celtics carries an implied win probability of approximately 75.0% based on the listed moneyline.",
+      "sourceUrl": "",
+      "publishedAt": "2027-01-01T19:50:51.044040Z",
+      "reportDate": "2027-01-01",
+      "game": "Boston Celtics at Utah Jazz",
+      "market": [
+        "Favorite: Boston Celtics -300 (75.0% implied).",
+        "Spread: Boston Celtics -7.5 (-110) / Utah Jazz +7.5 (-110).",
+        "Total: +223.5 (Over -115 / Under -105); elevated run-scoring baseball environment."
+      ],
+      "impliedProbability": [],
+      "whyItMatters": [
+        "The moneyline shows how strongly the market is leaning toward Boston Celtics before lineup, injury and late-news adjustments.",
+        "The spread gives reporters a cleaner read on expected margin than the moneyline alone.",
+        "The total frames the scoring environment and can be a useful signal for fantasy, pace and game-script coverage."
+      ],
+      "whatToWatch": [
+        "Line movement after injury, lineup, weather or starting-goalie news.",
+        "Whether the favorite price gets shorter or drifts back toward the underdog.",
+        "Whether the total moves enough to change the expected game environment."
+      ],
+      "storyAngles": []
+    },
     {
       "slug": "2026-12-31-washington-commanders-at-jacksonville-jaguars",
       "title": "NFL: Jacksonville Jaguars priced as heavy favorite vs Washington Commanders (-313)",
